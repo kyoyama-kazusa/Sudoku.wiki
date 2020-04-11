@@ -1,4 +1,4 @@
-标题：**盘面字符串输出的格式化字符串**
+标题：**`Grid` 实例对象输出用的格式化字符串**
 
 If you has known the whole outline of this solution, you want to know how to use grid format. First of all, I will give you some characters you should use.
 
