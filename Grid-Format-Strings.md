@@ -1,4 +1,4 @@
-标题：**盘面格式和解析为盘面的字符串样式**
+标题：**盘面字符串输出的格式化字符串**
 
 If you has known the whole outline of this solution, you want to know how to use grid format. First of all, I will give you some characters you should use.
 
@@ -136,7 +136,7 @@ Note that in multi-line output environment, placeholder characters `'0'` or `'.'
 
 标题：**示例**
 
-![](../pic/P1.png)
+![](https://github.com/Sunnie-Shine/Sudoku/tree/master/pic/P1.png)
 
 ```
 Format（格式）:
@@ -168,7 +168,7 @@ Output（输出结果）:
 
 
 
-![](../pic/P2.png)
+![](https://github.com/Sunnie-Shine/Sudoku/tree/master/pic/P2.png)
 
 ```
 Format（格式）:
@@ -220,7 +220,7 @@ Output（输出结果）:
 
 
 
-![](../pic/P3.png)
+![](https://github.com/Sunnie-Shine/Sudoku/tree/master/pic/P3.png)
 
 ```
 Format（格式）:
