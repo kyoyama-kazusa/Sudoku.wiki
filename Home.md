@@ -7,7 +7,7 @@ Welcome to the **Sudoku** wiki! Here displays the usages or introduction for som
 标题：**目录**
 
 * How To:<br/>如何使用：
-  * [Grid Formats and Parsing Formats](https://github.com/Sunnie-Shine/Sudoku/wiki/Grid-Format-and-Parsing-Format)<br/>`Grid` 对象的格式化和解析用字符串
+  * [Grid Format String](https://github.com/Sunnie-Shine/Sudoku/wiki/Grid-Format-and-Parsing-Format)<br/>`Grid` 对象的格式化字符串
   * [How To Use `AnalysisResult`](https://github.com/Sunnie-Shine/Sudoku/wiki/How-To-Use-AnalysisResult)<br/>如何使用 `AnalysisResult` 类
   * [How To Use `CodeCounter`](https://github.com/Sunnie-Shine/Sudoku/wiki/How-To-Use-CodeCounter)<br/>如何使用 `CodeCounter` 类
 * Miscellaneous:<br/>杂项：
