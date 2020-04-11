@@ -18,9 +18,9 @@ The operators within each row have the same precedence.
 | 9    | `x == y`<br/>`x != y`                                            | Equality<br/>相等判别运算符                                   |
 | 10   | `x & y`                                                        | Boolean logical AND or bitwise logical AND<br/>逻辑与和位与运算符 |
 | 11   | `x ^ y`                                                        | Boolean logical XOR or bitwise logical XOR<br/>逻辑异或和位异或运算符 |
-| 12   | `x | y`                                                       | Boolean logical OR or bitwise logical OR<br/>逻辑或和位或运算符   |
+| 12   | `x \| y`                                                       | Boolean logical OR or bitwise logical OR<br/>逻辑或和位或运算符   |
 | 13   | `x && y`                                                       | Conditional AND<br/>条件与运算符                            |
-| 14   | `x || y`                                                     | Conditional OR<br/>条件或运算符                             |
+| 14   | `x \|\| y`                                                     | Conditional OR<br/>条件或运算符                             |
 | 15   | `x ?? y`                                                       | Null-coalescing operator<br/>null 合并运算符                   |
 | 16   | `c ? t : f`                                                    | Conditional operator<br/>条件运算符                       |
 | 17   | `x = y`<br/>`x += y`<br/>`x -= y`<br/>`x *= y`<br/>`x /= y`<br/>`x %= y`<br/>`x &= y`<br/>`x \|= y`<br/>`x ^= y`<br/>`x <<= y`<br/>`x >>= y`<br/>`x ??= y`<br/>`=>` | Assignment and lambda declaration<br/>赋值和 Lambda 表达式声明运算符          |
