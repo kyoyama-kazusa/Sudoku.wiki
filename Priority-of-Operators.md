@@ -23,4 +23,4 @@ The operators within each row have the same precedence.
 | 14   | `x || y`                                                     | Conditional OR<br/>条件或运算符                             |
 | 15   | `x ?? y`                                                       | Null-coalescing operator<br/>null 合并运算符                   |
 | 16   | `c ? t : f`                                                    | Conditional operator<br/>条件运算符                       |
-| 17   | `x = y`<br/>`x += y`<br/>`x -= y`<br/>`x *= y`<br/>`x /= y`<br/>`x %= y`<br/>`x &= y`<br/>`x |= y`<br/>`x ^= y`<br/>`x <<= y`<br/>`x >>= y`<br/>`x ??= y`<br/>`=>` | Assignment and lambda declaration<br/>赋值和 Lambda 表达式声明运算符          |
+| 17   | `x = y`<br/>`x += y`<br/>`x -= y`<br/>`x *= y`<br/>`x /= y`<br/>`x %= y`<br/>`x &= y`<br/>`x \|= y`<br/>`x ^= y`<br/>`x <<= y`<br/>`x >>= y`<br/>`x ??= y`<br/>`=>` | Assignment and lambda declaration<br/>赋值和 Lambda 表达式声明运算符          |
