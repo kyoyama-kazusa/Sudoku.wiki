@@ -19,6 +19,7 @@ You can use all format string below to print the result.
 | `'a'`                            | All attributes of the puzzle will be shown here.<br/>所有的题目的特性都会显示在这里。 |
 | `'b'`                            | All assigment backdoors will be shown here.<br/>所有的填数后门都会显示在这里。 |
 | `'d'`                            | The detail of each technique type will be shown here. For example, the minimum value and total difficulty rating value will be shown at left side of the its technique group.<br/>所有的技巧分类的详情信息会被显示出来。比如，这个技巧名的所有技巧的最小值、难度系数总和将显示在该技巧统计信息的对应左侧。 |
+| `'l'`                            | Show all steps.<br/>展示所有技巧信息。 |
 
 The usage is `analysisResult.ToString(formatString)`.
 
