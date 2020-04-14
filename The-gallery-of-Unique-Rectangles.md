@@ -2,6 +2,8 @@ Keith has written an *Introduction to Unique Rectangles*. Here's a shot at all o
 
 Keith 写了一篇 *Introduction to Unique Rectangles*（《UR 的介绍》）。这里是给出所有 UR 的类型，它们以 Myth 给定的术语顺序列举出来。因为下面的描述对于不同类型而言都很重要，所以我还添加了一些不是严格需要提及的一些 UR 类型，比如在 "UR2X/1SL" 里的 "X" 来区分此处的强链是如何分布和放置的。另外，"Type x"（类型 x）也会在描述里提及到。
 
+> This page may not provide you with Chinese version.<br/>本文将不给出中文翻译的版本。
+
 # UR+1 (Type 1)
 
 One UR cell with extra candidates => "ab" can be removed from "abX".
