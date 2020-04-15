@@ -1,6 +1,6 @@
 Keith has written an *Introduction to Unique Rectangles*. Here's a shot at all of the UR options based on Myth's nomenclature. Because the descriptions of the different types are important, I've added some additional labeling which isn't strictly necessary, for example the "X" in UR2X/1SL to distinguish where the strong link is located. In addition, "Type x" refer to the historical typing definitions.
 
-Keith 写了一篇 *Introduction to Unique Rectangles*（《UR 的介绍》）。这里是给出所有 UR 的类型，它们以 Myth 给定的术语顺序列举出来。因为下面的描述对于不同类型而言都很重要，所以我还添加了一些不是严格需要提及的一些 UR 类型，比如在 "UR2X/1SL" 里的 "X" 来区分此处的强链是如何分布和放置的。另外，"Type x"（类型 x）也会在描述里提及到。
+Keith 写了一篇 *Introduction to Unique Rectangles*（《UR 的介绍》）。这里给出那些 UR 的类型，它们以 Myth 给定的术语按顺序列举出来。因为下面的描述对于不同类型而言都很重要，所以我还添加了一些不是严格需要提及的一些 UR 类型，比如在 "UR2X/1SL" 里的 "X" 来区分此处的强链是如何分布和放置的。另外，"Type x"（类型 x）也会在描述里提及到。
 
 > This page may not provide you with Chinese version.<br/>本文将不给出中文翻译的版本。
 
@@ -18,8 +18,6 @@ ab     abX
 # UR+2
 
 Two UR cells with a extra candidate / extra candidates.
-
-两个 UR 单元格都带有额外数字的类型。
 
 
 
