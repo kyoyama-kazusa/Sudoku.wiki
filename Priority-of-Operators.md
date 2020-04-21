@@ -11,7 +11,7 @@ The operators within each row have the same precedence.
 | 2    | `+x`<br/>`-x`<br/>`!x`<br/>`~x`<br/>`++x`<br/>`--x`<br/>`^x`<br/>`(T)x`<br/>`await`<br/>`&x`<br/>`*x` | Unary<br/>单目运算符                                      |
 | 3    | `true`<br/>`false`                                               | Boolean Unary<br/>单目布尔运算符                              |
 | 4    | `x..y`                                                         | Range<br/>范围运算符                                      |
-| 5    | `switch`                                                         | Switch expression declration<br/>Switch 表达式声明运算符
+| 5    | `switch`                                                         | Switch expression declaration<br/>Switch 表达式声明运算符
 | 6    | `x * y`<br/>`x / y`<br/>`x % y`                                    | Multiplicative<br/>乘除运算符                             |
 | 7    | `x + y`<br/>`x – y`                                              | Additive<br/>加减运算符                                   |
 | 8    | `x << y`<br/>`x >> y`                                            | Shift<br/>移位运算符                                      |
