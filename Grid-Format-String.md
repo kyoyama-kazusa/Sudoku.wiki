@@ -15,6 +15,8 @@ If you has known the whole outline of this solution, you want to know how to use
 | `!`                              | Modifiable values will be regarded as given ones.<br/>把可修改数值视为提示数的选项。 |
 | `:`                              | Candidates-has-been-eliminated option.<br/>显示盘面已删除的候选数的选项。            |
 | `#`                              | Intelligent output option.<br/>智能输出选项。                                       |
+| `~`                              | Sukaku string option.<br/>候选数数独输出选项。                                      |
+| `%`                              | Excel option.<br/>Excel 表格输出选项。                                             |
 
 If you write `grid.ToString("0")`, all empty cells will be replaced by character `'0'`; but if you write `grid.ToString(".")`, empty cells will be shown by `'.'`.
 
