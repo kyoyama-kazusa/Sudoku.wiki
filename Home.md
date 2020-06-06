@@ -10,6 +10,7 @@ Welcome to the **Sudoku** wiki! Here displays the usages or introduction for som
   * [Grid Format String](https://github.com/Sunnie-Shine/Sudoku/wiki/Grid-Format-String)<br/>`Grid` 对象的格式化字符串
   * [How To Use `AnalysisResult`](https://github.com/Sunnie-Shine/Sudoku/wiki/How-To-Use-AnalysisResult)<br/>如何使用 `AnalysisResult` 类
   * [How To Use `CodeCounter`](https://github.com/Sunnie-Shine/Sudoku/wiki/How-To-Use-CodeCounter)<br/>如何使用 `CodeCounter` 类
+  * [Work with `GridMap`](https://github.com/Sunnie-Shine/Sudoku/wiki/Work-with-GridMap)<br/>如何使用 `GridMap` 结构
 * Introduction to Techniques:<br/>技巧介绍
   * [Gallery of URs](https://github.com/Sunnie-Shine/Sudoku/wiki/The-gallery-of-Unique-Rectangles)<br/>UR 的类型
 * Miscellaneous:<br/>杂项：
