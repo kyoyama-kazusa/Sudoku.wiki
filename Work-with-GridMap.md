@@ -2,11 +2,11 @@
 
 
 
-`GridMap` is a struct, which means it is a value type. The instance of this type consists of 2 `long` values to describe a table of the usage of a sudoku grid. A `GridMap` instance describes a cell series at a grid status.
+`GridMap` is a struct, which means it is a value type. The instance of this type consists of 2 `long` values to describe a table of the usage of a sudoku grid. A `GridMap` instance describes a cell series in a grid status.
 
 `GridMap` 是一个结构体，这意味着它是一个值类型。这个类型大致是一个由 2 个 `long` 构成的一个盘面单元格使用表。一个实例可以表示一个盘面某个时刻下，使用到的单元格序列。
 
-This data structure only uses 81 of total 128 bits. Two `long` values will both use approximately 40 bits.
+This data structure only uses 81 of total 128 bits. Two `long` values will both use approximately only 40 bits.
 
 这个数据结构只会使用一共 128 比特里的其中 81 个比特，两个 `long` 数值都只会使用大约 40 个比特。
 
