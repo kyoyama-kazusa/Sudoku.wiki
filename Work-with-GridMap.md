@@ -20,7 +20,8 @@ var exemplar = new GridMap { 3 };
 
 // An instance with two cells set.
 var exemplar2 = new GridMap(new[] { 3, 5 });
-var examplar3 = new GridMap { 3, 5 };
+var exemplar3 = new GridMap(stackalloc[] { 3, 5 });
+var examplar4 = new GridMap { 3, 5 };
 
 // An instance with 21 cells set:
 // * * * | * * * | * * *
@@ -34,7 +35,7 @@ var examplar3 = new GridMap { 3, 5 };
 // . . * | . . . | . . .
 // . . * | . . . | . . .
 // . . * | . . . | . . .
-var exemplar4 = new GridMap(2);
+var exemplar5 = new GridMap(2);
 
 // An instance with 20 cells set:
 // * * . | * * * | * * *
@@ -48,8 +49,12 @@ var exemplar4 = new GridMap(2);
 // . . * | . . . | . . .
 // . . * | . . . | . . .
 // . . * | . . . | . . .
-var exemplar5 = new GridMap(2, false);
+var exemplar6 = new GridMap(2, false);
 ```
+
+> The last constructor `.ctor(int, bool)` is a `private` method, which means you can only use it in the struct range. If you want to use this constructor, please use the array `PeerTable` in the static class `Sudoku.Constants.Processings` instead.
+
+> 最后一个构造器 `.ctor(int, bool)` 是一个私有方法，这意味着你无法从结构外部调用它。如果你需要使用这个构造器，请你使用 `Sudoku.Constants.Processings` 这个静态类下面的 `PeerTable` 这个数组来获取。
 
 You can read file `GridMap.cs` to learn more about other constructors.
 
