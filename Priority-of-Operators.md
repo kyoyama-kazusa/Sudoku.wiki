@@ -7,7 +7,7 @@ The operators within each row have the same precedence.
 
 | No.<br/>编号  | Operators<br/>运算符                                                    | Name<br/>名称                                       |
 | ---- | ------------------------------------------------------------ | ------------------------------------------ |
-| 1    | `x.y`<br/>`x?.y`<br/>`x?[y]`<br/>`f(x)`<br/>`a[i]`<br/>`x++`<br/>`x--`<br/>`new`<br/>`typeof`<br/>`checked`<br/>`unchecked`<br/>`default`<br/>`nameof`<br/>`delegate`<br/>`sizeof`<br/>`stackalloc`<br/>`x->y` | Primary<br/>基本运算符                                    |
+| 1    | `x.y`<br/>`x?.y`<br/>`x?[y]`<br/>`f(x)`<br/>`a[i]`<br/>`x++`<br/>`x--`<br/>`new`<br/>`typeof`<br/>`checked`<br/>`unchecked`<br/>`default`<br/>`nameof`<br/>`delegate`<br/>`sizeof`<br/>`stackalloc`<br/>`x->y`<br/>`!` | Primary<br/>基本运算符                                    |
 | 2    | `+x`<br/>`-x`<br/>`!x`<br/>`~x`<br/>`++x`<br/>`--x`<br/>`^x`<br/>`(T)x`<br/>`await`<br/>`&x`<br/>`*x` | Unary<br/>单目运算符                                      |
 | 3    | `true`<br/>`false`                                               | Boolean Unary<br/>单目布尔运算符                              |
 | 4    | `x..y`                                                         | Range<br/>范围运算符                                      |
