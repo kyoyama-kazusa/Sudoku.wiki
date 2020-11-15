@@ -8,10 +8,10 @@ The operators within each row have the same precedence.
 | No.<br/>编号  | Operators<br/>运算符                                                    | Name<br/>名称                                       |
 | ---- | ------------------------------------------------------------ | ------------------------------------------ |
 | 1    | `x.y`<br/>`x?.y`<br/>`x?[y]`<br/>`f(x)`<br/>`a[i]`<br/>`x++`<br/>`x--`<br/>`new`<br/>`typeof`<br/>`checked`<br/>`unchecked`<br/>`default`<br/>`nameof`<br/>`delegate`<br/>`sizeof`<br/>`stackalloc`<br/>`x->y`<br/>`!` | Primary<br/>基本运算符                                    |
-| 2    | `+x`<br/>`-x`<br/>`!x`<br/>`~x`<br/>`++x`<br/>`--x`<br/>`^x`<br/>`(T)x`<br/>`await`<br/>`&x`<br/>`*x` | Unary<br/>单目运算符                                      |
-| 3    | `true`<br/>`false`                                               | Boolean Unary<br/>单目布尔运算符                              |
-| 4    | `x..y`                                                         | Range<br/>范围运算符                                      |
-| 5    | `switch`                                                         | Switch expression declaration<br/>Switch 表达式声明运算符
+| 2    | `+x`<br/>`-x`<br/>`!x`<br/>`~x`<br/>`++x`<br/>`--x`<br/>`^x`<br/>`(T)x`<br/>`await`<br/>`&x`<br/>`*x`<br/>`true`<br/>`false` | Unary<br/>单目运算符                                      |
+| 3    | `x..y`                                               | Range<br/>范围运算符                              |
+| 4    | `switch`                                                         | Switch expression declaration<br/>Switch 表达式声明运算符                                      |
+| 5    | `with`                                                         | With expression declaration<br/>With 表达式声明运算符 |
 | 6    | `x * y`<br/>`x / y`<br/>`x % y`                                    | Multiplicative<br/>乘除运算符                             |
 | 7    | `x + y`<br/>`x – y`                                              | Additive<br/>加减运算符                                   |
 | 8    | `x << y`<br/>`x >> y`                                            | Shift<br/>移位运算符                                      |
