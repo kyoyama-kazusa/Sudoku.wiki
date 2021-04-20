@@ -36,9 +36,21 @@ This step is important. You should copy folders `lang` into debug folders in the
 
 ![3](https://user-images.githubusercontent.com/23616315/103188813-e5db8d80-4904-11eb-8a98-c94acd586e28.png)
 
-## Step 4: Debug and run the solution
+## Step 4: Remove projects about `Sudoku.Bot` if need
 
-第四步：调试运行项目
+第四步：如果需要的话，可能需要删除有关 `Sudoku.Bot` 的所有项目
+
+Because some projects are used for the cases that is unnecessary for you (e.g. `Sudoku.Bot` and `Sudoku.Bot.Console`), you can delete them to avoid some possible errors after compiled. If some projects can't be compiled, it may be the `nupkg` package doesn't found in the local path.
+
+因为一些项目是用在一些对于你来说完全没有用途的地方的（比如 `Sudoku.Bot` 和 `Sudoku.Bot.Console`），因此你可以完全删除掉它们，以便编译的时候避免问题的出现。如果有一些项目无法编译，可能是因为项目本身的 `nupkg` 包没有自带。
+
+If you want to compile them, you should download the `nupkg` package from [this repo](https://github.com/huajitech/mirai-http-dotnet-sdk).
+
+如果你需要编译这些项目的话，你需要从[这个仓库](https://github.com/huajitech/mirai-http-dotnet-sdk)里下载 `nupkg` 包。
+
+## Step 5: Debug and run the solution
+
+第五步：调试运行项目
 
 The last step is to debug and run. Just click the compile button or select `Debug > Start Debugging` to debug. Make sure you have selected `Sudoku.Windows` as the start project.
 
