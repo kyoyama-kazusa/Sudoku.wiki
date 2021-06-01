@@ -277,7 +277,9 @@ namespace GeneratedNamespace
 这里就需要我们更新源代码了。我们把刚创建的控制台的程序的文件改成这样：
 
 ```csharp
-using GeneratedNamespace;GeneratedClass.Hello(who: "Sunnie");
+using GeneratedNamespace;
+
+GeneratedClass.Hello(who: "Sunnie");
 ```
 
 是的，就这两句话。这是 C# 9 提供的新特性：全局 `Main` 方法。当你只写了执行逻辑的时候，编译器会自动创建一个 `Program` 类，并带一个 `Main` 方法；然后这里的执行代码就是被一起塞进 `Main` 方法里的代码了。这个方法自带一个 `string[] args` 参数。所以你压根不用担心你写的代码会出问题，或者没办法用命令行参数。
