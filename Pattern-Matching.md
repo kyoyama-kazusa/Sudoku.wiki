@@ -126,37 +126,51 @@ else
 对位模式是将一个数据成员通过解构方法来产生解构，来判断属性数据的过程。假设我们拥有这样一个数据类型：
 
 ```csharp
-public readonly struct Point{    public int X;    public int Y;}
+public readonly struct Point
+{
+    public int X;
+    public int Y;
+}
 ```
 
 显然这里的 `X` 和 `Y` 是 `Point` 里仅存的两个数据成员。如果我们在某个时刻判断数据信息的具体数值的时候，我们可能会使用如下的写法：
 
 ```csharp
-if (point.X == 30 && point.Y == 30)    // ...
+if (point.X == 30 && point.Y == 30)
+    // ...
 ```
 
 在 C# 里，我们只要写上一个自定义的解构函数，就可以对对象进行解构操作。我们写一个 `Deconstruct` 方法，然后带有两个参数：`x` 和 `y`，它们都是 `out int` 类型的。
 
 ```csharp
-public void Deconstruct(out int x, out int y){    x = X;    y = Y;}
+public void Deconstruct(out int x, out int y)
+{
+    x = X;
+    y = Y;
+}
 ```
 
 通过这样的赋值后，我们就可以通过这个解构来完成数据的解构了：
 
 ```csharp
-var point = new Point { X = 10, Y = 60 };// Deconstruct.var (x, y) = point;
+var point = new Point { X = 10, Y = 60 };
+
+// Deconstruct.
+var (x, y) = point;
 ```
 
 当然，在模式匹配的时候，我们可以使用这样的代码对上面的写法进行简化：
 
 ```csharp
-if (x == 30 && y == 30)    // ...
+if (x == 30 && y == 30)
+    // ...
 ```
 
 不过，这样还不是很好看。因此 C# 还有这样的对位模式匹配：
 
 ```csharp
-if (point is (x: 30, y: 30))    // ...
+if (point is (x: 30, y: 30))
+    // ...
 ```
 
 通过一对小括号，我们可以实现对这个数据成员具体数值的检测。至于这里为什么是小写字母 `x` 和 `y`，是因为解构函数的参数分别是 `x` 和 `y`，这是一一对应的。正是因为如此，这个模式才叫做对位模式。其中，因为它借助了解构函数，而解构后的对象分配使用的是一对小括号（`var (x, y) = point;` 这个语句），因此为了配合这个写法，也用的是小括号。只是这里需要写出解构参数的名字。
@@ -170,13 +184,15 @@ if (point is (x: 30, y: 30))    // ...
 因为前文我们拥有了解构函数，也拥有了 `var` 模式，因此 C# 灵活的语法提供了 `var` 模式的解构版本：
 
 ```csharp
-if (point is var (x, y) && x == 30 && y == 30)    // ...
+if (point is var (x, y) && x == 30 && y == 30)
+    // ...
 ```
 
 稍微注意一下这里的语法是写成 `var (x, y)`。当然，你也可以内联 `var` 关键字。和值元组的语法一致，你依然可以用 `(var x, var y)` 的语法。
 
 ```csharp
-if (point is (var x, var y) && x == 30 && y == 30)    // ...
+if (point is (var x, var y) && x == 30 && y == 30)
+    // ...
 ```
 
 这样是可以的。
@@ -192,13 +208,15 @@ Point? nullable = new Point { X = 30, Y = 30 };
 此时，我们在后续的代码里，无从根据代码直接确定 `nullable` 是否为 `null`（除非看取了 `nullable` 的值才行）。因此，一旦我们对这个类型进行解构：
 
 ```csharp
-if (nullable is var (x, y))    // ...
+if (nullable is var (x, y))
+    // ...
 ```
 
 这就不单纯和 `var` 模式一样。它牵扯到数据是不是 `null` 才可解构的问题。如果数据都是 `null` 了，我们就无法解构。因此，可空值类型的解构模式会先判断对象是不是不为 `null`，然后才是解构。
 
 ```csharp
-if (nullable != null && nullable.Value is (x: var x, y: var y))    // ...
+if (nullable != null && nullable.Value is (x: var x, y: var y))
+    // ...
 ```
 
 > `nullable != null` 和 `nullable.HasValue` 是等效的，所以写 `nullable.HasValue` 也没问题。
@@ -208,13 +226,15 @@ if (nullable != null && nullable.Value is (x: var x, y: var y))    // ...
 一旦解构后，我们就有办法只判断其中的一个数据。假设前文的解构函数存在的话，那么我们必然会解构成两个数据（`x` 和 `y`）。但是，如果我们仅判断 `x` 的数据，而不关心 `y` 是多少的话，我们可以使用一个下划线 `_` 来表示“`y` 我们不用判断”，或者说“`y` 的模式匹配总是成立的”。
 
 ```csharp
-if (nullable is (x: 30, y: _))    // ...
+if (nullable is (x: 30, y: _))
+    // ...
 ```
 
 或者
 
 ```csharp
-if (nullable is var (x, _) && x == 30)    // ...
+if (nullable is var (x, _) && x == 30)
+    // ...
 ```
 
 这么写都是可以的。
@@ -226,7 +246,8 @@ if (nullable is var (x, _) && x == 30)    // ...
 与其单独讲类型模式，还不如让你先明白，声明模式的那个类型，就是类型模式。
 
 ```csharp
-if (list is int[] arr)    // ...
+if (list is int[] arr)
+    // ...
 ```
 
 所以，你干脆理解成这样：“声明模式 = 类型模式（就是这个类型）+ 变量定义”。但是，单独提出来说，是有原因的。
@@ -236,19 +257,37 @@ if (list is int[] arr)    // ...
 在 C# 里，`switch` 语句可以专门对一个不知道是什么类型的东西作模式匹配：
 
 ```csharp
-switch (obj){    case int[] arr: // ...    case IEnumerable<int> enumerable: // ...    case List<int> list: // ...    default: // ...}
+switch (obj)
+{
+    case int[] arr: // ...
+    case IEnumerable<int> enumerable: // ...
+    case List<int> list: // ...
+    default: // ...
+}
 ```
 
 这里，C# 也是允许的。可问题在于，`arr`、`enumerable` 等变量如果不用，我们无法去掉：C# 9 之前，这个变量是不可省去的：即使不用，你也得写弃元符号：`_`。
 
 ```csharp
-switch (obj){    case int[] _: // ...    case IEnumerable<int> _: // ...    case List<int> _: // ...    default: // ...}
+switch (obj)
+{
+    case int[] _: // ...
+    case IEnumerable<int> _: // ...
+    case List<int> _: // ...
+    default: // ...
+}
 ```
 
 不过，从 C# 9 开始，弃元符号就可以不写了。于是乎，模式匹配就可以简写成真正的类型模式了：
 
 ```csharp
-switch (obj){    case int[]: // ...    case IEnumerable<int>: // ...    case List<int>: // ...    default: // ...}
+switch (obj)
+{
+    case int[]: // ...
+    case IEnumerable<int>: // ...
+    case List<int>: // ...
+    default: // ...
+}
 ```
 
 ### 属性模式（Property Pattern）
@@ -260,13 +299,18 @@ switch (obj){    case int[]: // ...    case IEnumerable<int>: // ...    case Lis
 假如，我们现在的 `Point` 类型的 `X` 和 `Y` 不再使用字段表达，而是用属性来表达：
 
 ```csharp
-public readonly struct Point{    public int X { get; }    public int Y { get; }}
+public readonly struct Point
+{
+    public int X { get; }
+    public int Y { get; }
+}
 ```
 
 那么，我们即使不给出解构函数，也可以使用属性的方式来对每一个成员信息进行判断：
 
 ```csharp
-if (point is { X: 30, Y: 30 })    // ...
+if (point is { X: 30, Y: 30 })
+    // ...
 ```
 
 属性模式专门给属性提供数据判断的服务，因此这种模式叫属性模式。
@@ -276,7 +320,8 @@ if (point is { X: 30, Y: 30 })    // ...
 一般来说，属性模式下，由于不需要依赖于解构函数，因此属性是可以写出来判断的；反过来说，如果属性不判断的话，那么写出来就没意义了。不过 C# 的语法允许我们使用弃元来默认通过某个属性的判定：
 
 ```csharp
-if (point is { X: 30, Y: _ })    // ...
+if (point is { X: 30, Y: _ })
+    // ...
 ```
 
 这样的话，`Y` 属性是永真式，即不用判断了。说白了，这里的 `Y: _` 是可以不写的。只是 C# 允许这种语法存在，体现出了语法的灵活性。
@@ -286,7 +331,8 @@ if (point is { X: 30, Y: _ })    // ...
 如果属性模式里的成员为空，那么它表示什么呢？
 
 ```csharp
-if (nullable is { } point)    // ...
+if (nullable is { } point)
+    // ...
 ```
 
 是的，对于可空类型（不管是值类型也好，还是引用类型也好），都表示“不为 `null`”。比如 `nullable` 是一个可空的 `Point` 类型，那么 `is { }` 就表示 `nullable.HasValue`。当满足条件后，我们用 `point` 表示这个 `Point` 类型的数据。
@@ -305,7 +351,14 @@ C# 强大的地方在于，语法很灵活，这样我们写代码可以不用�
 C# 的属性模式是 C# 一大秀儿语法。它允许递归使用属性模式进行判断。假设我有这么一个对象：
 
 ```csharp
-public class Person{    public string Name { get; set; }    public int Age { get; set; }    public Gender Gender { get; set; }    public Person? Father { get; set; }    public Person? Mother { get; set; }}
+public class Person
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+    public Gender Gender { get; set; }
+    public Person? Father { get; set; }
+    public Person? Mother { get; set; }
+}
 ```
 
 这个对象是表示一个人的基本数据信息，比如名字啊、年龄啥的，当然也存储了 ta 的父母的实例的引用。
@@ -317,7 +370,18 @@ public class Person{    public string Name { get; set; }    public int Age { get
 假如，我们要判断是否某个人的姓名是“张三”、年龄 24，他爸叫“张二”、而他的妈妈则叫“李四”。如果要判断这个对象的具体信息，我们可以这么写代码：
 
 ```csharp
-if (    zhangSan is    {        Name: "Zhang San",        Age: 24,        Father: { Name: "Zhang 'er" },        Mother: { Name: "Li si" }    }){    Console.WriteLine("Zhang san does satisfy that condition.");}
+if (
+    zhangSan is
+    {
+        Name: "Zhang San",
+        Age: 24,
+        Father: { Name: "Zhang 'er" },
+        Mother: { Name: "Li si" }
+    }
+)
+{
+    Console.WriteLine("Zhang san does satisfy that condition.");
+}
 ```
 
 注意这里的模式匹配写法。前面模式匹配就用的是大括号，因此我们可以对对象的内部信息继续作判断。比如 `Father` 和 `Mother` 属性又是一个 `Person` 类型的对象，因此我们还可以接续一个大括号对 `Father` 和 `Mother` 的值的具体内容继续进行判断。
@@ -327,7 +391,35 @@ if (    zhangSan is    {        Name: "Zhang San",        Age: 24,        Father
 顺带给大家看下，C# 的模式匹配到底多有魅力：给大家展示一个我之前写过的一段代码，用到了这里的模式匹配。
 
 ```csharp
-if (    node is    {        Expression: MemberAccessExpressionSyntax        {            RawKind: (int)SyntaxKind.SimpleMemberAccessExpression,            Expression: MemberAccessExpressionSyntax            {                RawKind: (int)SyntaxKind.SimpleMemberAccessExpression,                Expression: IdentifierNameSyntax                {                    Identifier: { ValueText: "TextResources" }                },                Name: IdentifierNameSyntax                {                    Identifier: { ValueText: "Current" }                }            },            Name: IdentifierNameSyntax            {                Identifier: { ValueText: var methodName }            } nameNode        },        ArgumentList: var argList    }){    // ...}
+if (
+    node is
+    {
+        Expression: MemberAccessExpressionSyntax
+        {
+            RawKind: (int)SyntaxKind.SimpleMemberAccessExpression,
+            Expression: MemberAccessExpressionSyntax
+            {
+                RawKind: (int)SyntaxKind.SimpleMemberAccessExpression,
+                Expression: IdentifierNameSyntax
+                {
+                    Identifier: { ValueText: "TextResources" }
+                },
+                Name: IdentifierNameSyntax
+                {
+                    Identifier: { ValueText: "Current" }
+                }
+            },
+            Name: IdentifierNameSyntax
+            {
+                Identifier: { ValueText: var methodName }
+            } nameNode
+        },
+        ArgumentList: var argList
+    }
+)
+{
+    // ...
+}
 ```
 
 这里，这么一大坨都是递归的模式匹配。正好这体现出了模式匹配的魅力。
@@ -339,7 +431,8 @@ if (    node is    {        Expression: MemberAccessExpressionSyntax        {   
 前面的模式可以解决一大部分的问题了，但是有些时候，数据判断和取值无法对一个范围来判断，因此还不够灵活。C# 里还有关系模式，来对数据的范围来判断。
 
 ```csharp
-if (obj is > 30)    // ...
+if (obj is > 30)
+    // ...
 ```
 
 即使 `obj` 不是 `int` 类型，我们依旧可以这么写。这个代码等价于 `obj is int i && i > 30`。
@@ -349,7 +442,17 @@ C# 允许 `>`、`>=`、`<` 和 `<=` 四个运算符，写在 `is` 后，来表�
 给大家看一个例子：
 
 ```csharp
-Console.WriteLine(Classify(13)); // output: Too highConsole.WriteLine(Classify(double.NaN)); // output: UnknownConsole.WriteLine(Classify(2.4)); // output: Acceptablestatic string Classify(double measurement) => measurement switch{    < -4.0 => "Too low",    > 10.0 => "Too high",    double.NaN => "Unknown",    _ => "Acceptable",};
+Console.WriteLine(Classify(13)); // output: Too high
+Console.WriteLine(Classify(double.NaN)); // output: Unknown
+Console.WriteLine(Classify(2.4)); // output: Acceptable
+
+static string Classify(double measurement) => measurement switch
+{
+    < -4.0 => "Too low",
+    > 10.0 => "Too high",
+    double.NaN => "Unknown",
+    _ => "Acceptable",
+};
 ```
 
 不过怎么理解，就靠你自己了。
@@ -359,7 +462,10 @@ Console.WriteLine(Classify(13)); // output: Too highConsole.WriteLine(Classify(d
 正是因为出了这个模式，下面两句话就变成等价的了：
 
 ```csharp
-int v = 30;bool condition1 = v > 30;bool condition2 = v is > 30;
+int v = 30;
+
+bool condition1 = v > 30;
+bool condition2 = v is > 30;
 ```
 
 显然，要不要 `is`，语句都可以理解。但是，有 `is` 需要模式匹配，因此显然复杂一点。因此，我们建议在数据类型不用判断的时候，不要使用 `is`。当然，这里说的结论指的是这里这种情况。
@@ -393,7 +499,8 @@ static bool IsLetter(char c) => c is (>= 'a' and <= 'z') or (>= 'A' and <= 'Z');
 取反模式用 `not`。
 
 ```csharp
-if (input is not null)    // ...
+if (input is not null)
+    // ...
 ```
 
 最常见的就是这里。我们如果判断对象是不是不为 `null`，那么我们最常用的就是写成 `is not null`。`is null` 属于前面的常量模式，判断对象是不是 `null`。它和 `==` 运算符的区别是，`==` 运算符可重载，重载会影响 `==` 的判断和使用逻辑；而 `is` 是永远不变的判断模式。
@@ -403,19 +510,24 @@ if (input is not null)    // ...
 当然，你也可以混用到 `and` 和 `or` 关键字拼接起来的模式里。
 
 ```csharp
-if (ch is >= '0' and <= '9' or '.')    // ...
+if (ch is >= '0' and <= '9' or '.')
+    // ...
 ```
 
 这表示 `ch` 是不是字符 0 到 9，或者是小数点。将其取反：
 
 ```csharp
-if (ch is not (>= '0' and <= '9' or '.'))    // ...
+if (ch is not (>= '0' and <= '9' or '.'))
+    // ...
 ```
 
 这就表示取反。当然了，你可以使用类似数学知识，将 `not` 套到小括号里：
 
 ```csharp
-if (ch is not (>= '0' and <= '9' or '.')) ;if (ch is not ((>= '0' and <= '9') or '.')) ;if (ch is not (>= '0' and <= '9') and not '.') ;if (ch is (not >= '0' or not <= '9') and not '.') ;
+if (ch is not (>= '0' and <= '9' or '.')) ;
+if (ch is not ((>= '0' and <= '9') or '.')) ;
+if (ch is not (>= '0' and <= '9') and not '.') ;
+if (ch is (not >= '0' or not <= '9') and not '.') ;
 ```
 
 这 4 行内容可以帮助你理解和拼接模式的具体内容。
@@ -441,13 +553,35 @@ if (ch is (not >= '0' or not <= '9') and not '.') ;
 因为属性模式本身有些地方很鸡肋，因此出现了扩展属性模式。扩展属性模式允许将层级的大括号缩减成 `A.B.C` 的形式。
 
 ```csharp
-if (    zhangSan is    {        Name: "Zhang San",        Age: 24,        Father: { Name: "Zhang 'er" },        Mother: { Name: "Li si" }    }){    Console.WriteLine("Zhang san does satisfy that condition.");}
+if (
+    zhangSan is
+    {
+        Name: "Zhang San",
+        Age: 24,
+        Father: { Name: "Zhang 'er" },
+        Mother: { Name: "Li si" }
+    }
+)
+{
+    Console.WriteLine("Zhang san does satisfy that condition.");
+}
 ```
 
 这是之前的属性递归介绍的代码。这个写法里，`Father` 里再次包含一层大括号。扩展属性模式允许将这个代码简写为 `Father.Name`：
 
 ```csharp
-if (    zhangSan is    {        Name: "Zhang San",        Age: 24,        Father.Name: "Zhang 'er",        Mother.Name: "Li si"    }){    Console.WriteLine("Zhang san does satisfy that condition.");}
+if (
+    zhangSan is
+    {
+        Name: "Zhang San",
+        Age: 24,
+        Father.Name: "Zhang 'er",
+        Mother.Name: "Li si"
+    }
+)
+{
+    Console.WriteLine("Zhang san does satisfy that condition.");
+}
 ```
 
 即少一个大括号的层级级别。
@@ -459,7 +593,10 @@ if (    zhangSan is    {        Name: "Zhang San",        Age: 24,        Father
 C# 拥有各种各样的集合类型，但是它们不统一的地方是，有些用 `Count` 表示长度，有些则是 `Length`。C# 为了避免这个差异，长度模式匹配的时候，可以使用中括号来匹配它们：
 
 ```csharp
-object o = new int[5] { 1, 3, 5, 7, 9 };if (o is int[] [10])    // ...
+object o = new int[5] { 1, 3, 5, 7, 9 };
+
+if (o is int[] [10])
+    // ...
 ```
 
 注意这里的 `int[] [10]` 写法。`int[]` 是判断 `o` 是不是 `int[]` 类型的。如果是，则判断模式 `[10]`。是的，这是一个模式，叫做长度模式，判断这个集合是不是长度为 10。在 `int[]` 里等价于 `is int[] { Length: 10 }`；不过对于一些别的集合，可能 `Length` 就得换成 `Count` 了。在此啰嗦一下，如果一个集合既有 `Length` 又有 `Count` 属性的话，实际判断的时候用的是前者，即 `Length`。
@@ -475,7 +612,8 @@ object o = new int[5] { 1, 3, 5, 7, 9 };if (o is int[] [10])    // ...
 显然，既然有了长度，自然就可以根据索引来判别具体的内容了。
 
 ```csharp
-if (arr is int[] [10] { [3]: 10 })    // ...
+if (arr is int[] [10] { [3]: 10 })
+    // ...
 ```
 
 你猜猜这个是什么意思呢？是的，判断 `arr is int[] arr && arr.Length == 10 && arr[3] == 10`。
@@ -493,13 +631,15 @@ if (arr is int[] [10] { [3]: 10 })    // ...
 我们使用一对大括号进行判断。使用范围记号 `..` 来表达“这是一个范围”。举个例子：`{ 1, .., 3 }` 表示判断一个序列的第一个元素是不是 1，而最后一个元素是不是 3。所以，自然这个写法就等价于下面这个格式了：
 
 ```csharp
-if (arr is [10] { 1, .., 3 })    // ...
+if (arr is [10] { 1, .., 3 })
+    // ...
 ```
 
 它等价于
 
 ```csharp
-if (arr.Length == 10 && arr[0] == 1 && arr[^1] == 3)    // ...
+if (arr.Length == 10 && arr[0] == 1 && arr[^1] == 3)
+    // ...
 ```
 
 这里的 `^1` 是 C# 8 里的表达式，表示倒数第一个元素。`^n` 就是倒数第 n 个元素。可以从这个写法里看出，`..` 是灵活的：它不是固定长度，是随着整个模式匹配的序列来确定 `..` 的长度的。这么写是为了简化代码的书写格式。
@@ -507,7 +647,8 @@ if (arr.Length == 10 && arr[0] == 1 && arr[^1] == 3)    // ...
 当然，假设我们判断倒数第二个元素而不是倒数第一个的话，那么我们可以尝试在倒数第一个元素的判断信息上添加弃元记号 `_` 来表达占位：
 
 ```csharp
-if (arr is [10] { 1, .., 3, _ })    // ...
+if (arr is [10] { 1, .., 3, _ })
+    // ...
 ```
 
 弃元记号在这里起到了很重要的作用。一个弃元记号占一个位置，这恰好表达和判断了 `arr[^2]` 的数据，而不是 `arr[^1]`。
@@ -517,7 +658,9 @@ if (arr is [10] { 1, .., 3, _ })    // ...
 和前文一致，要用这个模式的话，这个数据类型除了拥有 `Length` 或 `Count` 属性外，索引器成员是必不可少的。另外，如果你不写上范围记号 `..` 的话，就成了判断恰好这些数据了。
 
 ```csharp
-if (arr is [10] { 1, 2, 4 }) ;if (arr is [10] { 1, 2, 4, .. }) ;if (arr is { 1, 2, 4 }) ;
+if (arr is [10] { 1, 2, 4 }) ;
+if (arr is [10] { 1, 2, 4, .. }) ;
+if (arr is { 1, 2, 4 }) ;
 ```
 
 这三个写法的区别是，第一个和第二个是一样的判断：因为 `{ 1, 2, 4 }` 按照顺序，判断的都是前三个数据的数值，因此长度给出后，判断的自然是前三个数据了，而后续的数据不用管，写上 `..` 和不写 `..` 都是没有关系的。但是第三个则不一样了。第三个因为长度模式不存在的关系，模式匹配的长度模式会依赖于 `{ 1, 2, 4 }` 这个列表模式。这个模式只给出了三个元素，因此不写长度模式的话，编译器会认为这个写法下，长度模式是 `[3]`；相反，如果你加上了 `..` 的话，编译器就不再去确认后面的元素信息了。
@@ -544,13 +687,15 @@ if (arr is [10] { 1, 2, 4 }) ;if (arr is [10] { 1, 2, 4, .. }) ;if (arr is { 1, 
 C# 允许对集合类型的分片。举个例子。
 
 ```csharp
-if (arr is [10] { _, .. var slice, _ })    // ...
+if (arr is [10] { _, .. var slice, _ })
+    // ...
 ```
 
 这段代码表示，我们将中间的 8 个元素提取出来，变成一个列表。它等价于这个写法：
 
 ```csharp
-if (arr.Length == 10 && arr[1..^1] is var slice)    // ...
+if (arr.Length == 10 && arr[1..^1] is var slice)
+    // ...
 ```
 
 一定要注意，`1..^1` 的语义是“取` [1]` 到 `[^2]` 的元素，而绝对不是取到 `^1`。因为 C# 的范围表达式是取前不取后的（前闭后开的半开区间）。
