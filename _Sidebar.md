@@ -1,14 +1,14 @@
-* 基本内容
-  * [如何编译整个解决方案](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
-  * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
-  * [文件夹介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-Of-All-Folders)
-  * [数独解题技巧和算法支持](https://github.com/SunnieShine/Sudoku/wiki/Technique-Supports)
 * 更新
   * [0.1](https://github.com/SunnieShine/Sudoku/wiki/Version-0.1)
   * [0.2](https://github.com/SunnieShine/Sudoku/wiki/Version-0.2)
   * [0.3](https://github.com/SunnieShine/Sudoku/wiki/Version-0.3)
   * [0.4](https://github.com/SunnieShine/Sudoku/wiki/Version-0.4)
   * [0.5](https://github.com/SunnieShine/Sudoku/wiki/Version-0.5)
+* 基本内容
+  * [如何编译整个解决方案](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
+  * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
+  * [文件夹介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-Of-All-Folders)
+  * [数独解题技巧和算法支持](https://github.com/SunnieShine/Sudoku/wiki/Technique-Supports)
 * C# 语法选讲
   * C# 7
     * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
