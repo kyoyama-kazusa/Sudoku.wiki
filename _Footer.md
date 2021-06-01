@@ -1,1 +1,1 @@
-<center><b>Copyright (c) Sunnie 2021, all rights reserved.</b></center>
+**Copyright (c) Sunnie 2021, all rights reserved.**
