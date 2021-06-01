@@ -1,9 +1,9 @@
 * 更新
-  * [0.1](https://github.com/SunnieShine/Sudoku/wiki/Version-0.1)
-  * [0.2](https://github.com/SunnieShine/Sudoku/wiki/Version-0.2)
-  * [0.3](https://github.com/SunnieShine/Sudoku/wiki/Version-0.3)
-  * [0.4](https://github.com/SunnieShine/Sudoku/wiki/Version-0.4)
-  * [0.5](https://github.com/SunnieShine/Sudoku/wiki/Version-0.5)
+  * [V0.1 (20210110)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.1)
+  * [V0.2 (20210126)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.2)
+  * [V0.3 (20210313)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.3)
+  * [V0.4 (20210414)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.4)
+  * [V0.5](https://github.com/SunnieShine/Sudoku/wiki/Version-0.5)
 * 基本内容
   * 解决方案介绍
     * [如何编译整个解决方案](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
