@@ -14,9 +14,10 @@
     * [条件编译符号介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-About-Conditional-Compilation-Symbols)
     * [条件编译符号列表](https://github.com/SunnieShine/Sudoku/wiki/List-Of-Conditional-Compilation-Symbols)
     * [使用 `SudokuGrid` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
+    * [`SudokuGrid` 结构的格式化字符串](https://github.com/SunnieShine/Sudoku/wiki/Formats-Of-SudokuGrid)
   * API 使用
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
-    * [数独盘面格式化字符串介绍](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
+    * [数独盘面格式化字符串支持情况](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
     * [批处理指令](https://github.com/SunnieShine/Sudoku/wiki/Batch-Commands)
   * 其它
     * [如何使用机器人项目](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-Bot-Projects)
