@@ -2,9 +2,9 @@ Welcome to the **Sudoku** wiki! Some pages only support Chinese... I'm sorry for
 
 欢迎来到 **Sudoku** 的 Wiki 界面！一些页面只支持中文，抱歉了。
 
-The link displayed as bold means the page supports English.
-
-粗体呈现的链接是支持英文的。
+> The link displayed as bold means the page supports English.
+>
+> 粗体呈现的链接是支持英文的。
 
 * 更新
   * [V0.1 (20210110)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.1)
