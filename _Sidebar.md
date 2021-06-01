@@ -1,5 +1,6 @@
 * 基本内容
   * [如何编译整个解决方案](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
+  * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
 * 更新
   * [0.1](https://github.com/SunnieShine/Sudoku/wiki/Version-0.1)
   * [0.2](https://github.com/SunnieShine/Sudoku/wiki/Version-0.2)
