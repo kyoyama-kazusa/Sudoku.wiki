@@ -1,6 +1,6 @@
 ## 基本信息
 
-异常类名：`InvlidPuzzleException`
+异常类名：`InvalidPuzzleException`
 
 命名空间：`Sudoku`
 
