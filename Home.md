@@ -64,6 +64,7 @@ Welcome to the Sudoku wiki! Some pages only support Chinese... I'm sorry for tha
 
 解决方案甚至贴心地给你提供了语义分析器，可对你书写的代码进行代码分析。分析类别分项目相关和语法相关两类分析诊断信息，详情请参考本节的内容。
 
+* [什么是语义分析器](https://github.com/SunnieShine/Sudoku/wiki/What-Is-A-Code-Analyzer)
 * [分类表](https://github.com/SunnieShine/Sudoku/wiki/Code-Analysis-Table)
 
 ## C# 语法选讲
