@@ -25,6 +25,8 @@
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
     * [数独盘面格式串支持情况](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
     * [批处理指令](https://github.com/SunnieShine/Sudoku/wiki/Batch-Commands)
+  * 老的技巧算法参考
+    * [复杂鱼](https://github.com/SunnieShine/Sudoku/wiki/Old-Algorithm:-Complex-Fish)
   * 其它
     * [如何使用机器人项目](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-Bot-Projects)
 * C# 语法选讲
