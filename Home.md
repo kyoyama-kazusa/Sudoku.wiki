@@ -46,6 +46,7 @@ Welcome to the **Sudoku** wiki! Some pages only support Chinese... I'm sorry for
     * [批处理指令](https://github.com/SunnieShine/Sudoku/wiki/Batch-Commands)
   * 开发参考
     * [如何取消一个 `Task` 对象](https://github.com/SunnieShine/Sudoku/wiki/How-To-Cancel-A-Task)
+    * [如何添加一个菜单选项](https://github.com/SunnieShine/Sudoku/wiki/How-To-Add-A-Menu-Item)
   * 老的技巧算法参考
     * [复杂鱼](https://github.com/SunnieShine/Sudoku/wiki/Old-Algorithm:-Complex-Fish)
     * [死亡绽放](https://github.com/SunnieShine/Sudoku/wiki/Old-Algorithm:-Death-Blossom)
