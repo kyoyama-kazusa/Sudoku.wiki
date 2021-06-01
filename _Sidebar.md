@@ -21,6 +21,8 @@
     * [`Cells` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-Cells)
     * [`AnalysisResult` 记录类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Record-Class-AnalysisResult)
     * [`CodeCounter` 类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Class-CodeCounter)
+    * 异常
+      * [AssemblyFailedToLoadException](https://github.com/SunnieShine/Sudoku/wiki/Exception-AssemblyFailedToLoadException)
   * API 使用
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
     * [数独盘面格式串支持情况](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
