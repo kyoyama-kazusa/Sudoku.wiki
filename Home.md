@@ -59,7 +59,16 @@ Welcome to the Sudoku wiki! Some pages only support Chinese... I'm sorry for tha
   * [如何使用机器人项目](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-Bot-Projects)
   * [伪代码约定](https://github.com/SunnieShine/Sudoku/wiki/Pseudo-Code-Convention)
 
+
+## 语义分析
+
+解决方案甚至贴心地给你提供了语义分析器，可对你书写的代码进行代码分析。分析类别分项目相关和语法相关两类分析诊断信息，详情请参考本节的内容。
+
+* [分类表](https://github.com/SunnieShine/Sudoku/wiki/Code-Analysis-Table)
+
 ## C# 语法选讲
+
+本节提供 C# 一些新语法的内容讲解。
 
 * C# 7
   * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
