@@ -25,6 +25,13 @@
       * [`AssemblyFailedToLoadException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-AssemblyFailedToLoadException)
       * [`FailedToFillValueException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-FailedToFillValueException)
       * [`InvalidPuzzleException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-InvalidPuzzleException)
+      * [`MultipleSolutionsException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-MultipleSolutionsException)
+      * [`NoSolutionException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-NoSolutionException)
+      * [`PuzzleShouldHaveBeenSolvedException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-PuzzleShouldHaveBeenSolvedException)
+      * [`RecognizerHasNotBeenInitializedException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-RecognizerHasNotBeenInitializedException)
+      * [`ResourceCannotBeFoundException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-ResourceCannotBeFoundException)
+      * [`TesseractException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-TesseractException)
+      * [`WrongStepException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-WrongStepException)
   * API 使用
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
     * [数独盘面格式串支持情况](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
