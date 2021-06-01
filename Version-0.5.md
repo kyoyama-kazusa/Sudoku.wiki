@@ -1,0 +1,26 @@
+## API 变动
+
+### Bug 修复
+
+* 对于 BUG + n 技巧，无法显示出真数的信息（[#I3PJ3V](https://gitee.com/SunnieShine/Sudoku/issues/I3PJ3V)）。
+
+### 增加
+
+* 为 `SudokuGrid` 结构添加 `IsEmpty`、`IsUndefined` 和 `IsDebuggerUndefined` 属性，可用于模式匹配；
+* 添加 `Sudoku.CodeGen.PrimaryConstructor` 项目，用来给一些类自动生成主构造器；
+* 添加 `Sudoku.CodeGen.StructParameterlessConstructor` 项目，用来给结构自动生成一个无参构造器，并禁止任何对象引用此构造器；
+* 添加 `Sudoku.CodeGen.Deconstruction` 项目，用来给非递归嵌套的类型自动生成解构函数；
+* 添加 `Sudoku.CodeGen.Equality` 项目，用来自动生成相等性比较函数 `Equals`；
+* 添加 `Sudoku.CodeGen.HashCode` 项目，用来自动生成哈希码计算函数 `GetHashCode`；
+* 添加 `Sudoku.CodeGen.RefStructDefaults` 项目，用来自动为引用结构生成无意义的重写方法（比如 `Equals` 方法）；
+* 添加 `Sudoku.CodeGen.GetEnumerator` 项目，用于自动生成 `GetEnumerator` 的相关执行方法；
+* 添加 `Sudoku.CodeGen.DiagnosticInfo` 项目，专门为了提供项目分析器的 ID 和分类的类；
+* 添加 `Sudoku.XmlDocs` 和 `Sudoku.XmlDocs.Console` 项目，用来生成整个解决方案所有项目的文档注释。
+
+### 修改
+
+* **重大修改：所有的项目不再支持 CLS 公共语言标准**（因为各个源代码生成器需要依赖变长参数初始化的特性，而这个东西是不符合 CLS 要求的）；
+* 将注入式语义分析器修改为 VSIX 插件式语义分析器；
+* 把原始 `BitOperations` 的相关代码生成改成用源代码生成器 `Sudoku.CodeGen.BitOperations` 项目自动生成；
+* 将 `Sudoku.CodeGen` 项目里的内容移动到 `Sudoku.CodeGen.KeyedTuple` 项目里；
+* 添加 `SUDOKU_GRID_LINQ` 条件编译符号到所有有关 `SudokuGrid` 的 LINQ 相关迭代器的文件上，于是所有 `SudokuGrid` 有关的 LINQ 操作需要你启用了此符号才能使用了。
