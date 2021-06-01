@@ -12,7 +12,7 @@ Update Logs:
 
 更新日志：
 
-*[更新日志](https://github.com/SunnieShine/Sudoku/wiki/Update-Log)
+* [更新日志](https://github.com/SunnieShine/Sudoku/wiki/Update-Log)
 
 Language Features:
 
