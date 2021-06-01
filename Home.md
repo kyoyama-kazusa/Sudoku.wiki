@@ -6,7 +6,13 @@ Welcome to the Sudoku wiki! Some pages only support Chinese... I'm sorry for tha
 >
 > 粗体呈现的链接是支持英文的。
 
-## 更新
+
+
+## 更新 (Update Log)
+
+This section lists the update logs. If you want to check what content was added, removed or updated, please see them below.
+
+本节陈列更新日志。如果你要查看什么东西添加了、删掉了或者是更新了，就查看下面这些链接。
 
 * [V0.1 (20210110)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.1)
 * [V0.2 (20210126)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.2)
@@ -14,7 +20,13 @@ Welcome to the Sudoku wiki! Some pages only support Chinese... I'm sorry for tha
 * [V0.4 (20210414)](https://github.com/SunnieShine/Sudoku/wiki/Version-0.4)
 * [V0.5](https://github.com/SunnieShine/Sudoku/wiki/Version-0.5)
 
-## 基本内容
+
+
+## 基本内容 (Basic Links)
+
+This section you'll find the details about this solution.
+
+这一节你可以找到关于整个解决方案的详细内容。
 
 * 解决方案介绍
   * [**如何编译代码 (How to compile the solution)**](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
@@ -60,16 +72,21 @@ Welcome to the Sudoku wiki! Some pages only support Chinese... I'm sorry for tha
   * [伪代码约定](https://github.com/SunnieShine/Sudoku/wiki/Pseudo-Code-Convention)
 
 
-## 语义分析
 
-解决方案甚至贴心地给你提供了语义分析器，可对你书写的代码进行代码分析。分析类别分项目相关和语法相关两类分析诊断信息，详情请参考本节的内容。
+## 语义分析 (Code Analysis)
+
+In this section, you'll find the code analyzers and fixers about this solution. This solution provides you with code analyzers that analyzes the code written and find the diagnostic result about this solution or .NET analyzers can't analyze on this case. Code analyzers can be separated to two parts: 1) About solution, 2) About syntax. You'll find them below.
+
+这一节将给出整个解决方案的代码分析和修补工具。解决方案甚至贴心地给你提供了语义分析器，可对你书写的代码进行代码分析。分析类别分项目相关和语法相关两类分析诊断信息，详情请参考本节的内容。
 
 * [什么是语义分析器](https://github.com/SunnieShine/Sudoku/wiki/What-Is-A-Code-Analyzer)
 * [分类表](https://github.com/SunnieShine/Sudoku/wiki/Code-Analysis-Table)
 
-## C# 语法选讲
+## C# 语法选讲 (Language Features)
 
-本节提供 C# 一些新语法的内容讲解。
+This section provides you with newer C# programming language features and their details. If you don't know when or how to use them, see them below.
+
+本节提供 C# 一些新语法的内容讲解。如果你不是很会用，或者不知道啥时候用的话，那就看链接吧。
 
 * C# 7
   * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
