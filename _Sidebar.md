@@ -11,11 +11,13 @@
     * [数独解题技巧和算法支持](https://github.com/SunnieShine/Sudoku/wiki/Technique-Supports)
     * [程序热键（快捷键）](https://github.com/SunnieShine/Sudoku/wiki/Program-Hotkeys)
   * API 介绍
-    * [条件编译符号介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-About-Conditional-Compilation-Symbols)
-    * [条件编译符号列表](https://github.com/SunnieShine/Sudoku/wiki/List-Of-Conditional-Compilation-Symbols)
-    * [`SudokuGrid` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
-    * [`SudokuGrid` 结构的格式串](https://github.com/SunnieShine/Sudoku/wiki/Formats-Of-SudokuGrid)
-    * [`SudokuGrid` 结构和 LINQ](https://github.com/SunnieShine/Sudoku/wiki/SudokuGrid-LINQ-Operations)
+    * 条件编译符号
+      * [条件编译符号介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-About-Conditional-Compilation-Symbols)
+      * [条件编译符号列表](https://github.com/SunnieShine/Sudoku/wiki/List-Of-Conditional-Compilation-Symbols)
+    * `SudokuGrid` 结构
+      * [`SudokuGrid` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
+      * [`SudokuGrid` 结构的格式串](https://github.com/SunnieShine/Sudoku/wiki/Formats-Of-SudokuGrid)
+      * [`SudokuGrid` 结构和 LINQ](https://github.com/SunnieShine/Sudoku/wiki/SudokuGrid-LINQ-Operations)
     * [`Cells` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-Cells)
     * [`AnalysisResult` 记录类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Record-Class-AnalysisResult)
     * [`CodeCounter` 类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Class-CodeCounter)
