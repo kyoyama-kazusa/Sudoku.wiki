@@ -42,9 +42,9 @@ var exemplar5 = new Cells(2);
 var exemplar6 = new Cells(2, false);
 ```
 
-> 最后一个构造器 [`.ctor(int, bool)`](https://github.com/SunnieShine/Sudoku/blob/master/Sudoku.Core/Data/Cells.cs#L195) 是一个私有方法，这意味着你无法从结构外部调用它。如果你需要使用这个构造器，请你使用 `Sudoku.Constants.Processings` 这个静态类下面的 [`Peers`](https://github.com/SunnieShine/Sudoku/blob/master/Sudoku.Core/Constants/Processings.cs#L66) 这个数组，以及 [`PeerMaps`](https://github.com/SunnieShine/Sudoku/blob/master/Sudoku.Core/Constants/Processings.cs#L156) 这个数组来获取。
+> 最后一个构造器 [`.ctor(int, bool)`](https://github.com/SunnieShine/Sudoku/blob/master/src/Sudoku.Core/Data/Cells.cs#L195) 是一个私有方法，这意味着你无法从结构外部调用它。如果你需要使用这个构造器，请你使用 `Sudoku.Constants.Processings` 这个静态类下面的 [`Peers`](https://github.com/SunnieShine/Sudoku/blob/master/src/Sudoku.Core/Constants/Processings.cs#L66) 这个数组，以及 [`PeerMaps`](https://github.com/SunnieShine/Sudoku/blob/master/src/Sudoku.Core/Constants/Processings.cs#L156) 这个数组来获取。
 
-你可以查看 [`Cells.cs`](https://github.com/SunnieShine/Sudoku/blob/master/Sudoku.Core/Data/Cells.cs) 来了解更多有关其他构造器的信息。
+你可以查看 [`Cells.cs`](https://github.com/SunnieShine/Sudoku/blob/master/src/Sudoku.Core/Data/Cells.cs) 来了解更多有关其他构造器的信息。
 
 
 
