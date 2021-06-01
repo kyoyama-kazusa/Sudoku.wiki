@@ -12,7 +12,7 @@
   * [程序热键（快捷键）](https://github.com/SunnieShine/Sudoku/wiki/Program-Hotkeys)
 * API 使用
   * [数独盘面格式化字符串介绍](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
-  * [批处理指令](#)
+  * [批处理指令](https://github.com/SunnieShine/Sudoku/wiki/Batch-Commands)
 * C# 语法选讲
   * C# 7
     * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
