@@ -6,7 +6,7 @@ Basic Pages:
 
 基本页面：
 
-* [**How to compile the solution (如何编译代码)**](https://github.com/SunnieShine/Sudoku/wiki/How-to-compile-the-solution)
+* [**How to compile the solution (如何编译代码)**](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
 
 Language Features:
 
