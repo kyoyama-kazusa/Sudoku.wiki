@@ -49,6 +49,7 @@ Welcome to the **Sudoku** wiki! Some pages only support Chinese... I'm sorry for
     * [死亡绽放](https://github.com/SunnieShine/Sudoku/wiki/Old-Algorithm:-Death-Blossom)
   * 其它
     * [如何使用机器人项目](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-Bot-Projects)
+    * [伪代码约定](https://github.com/SunnieShine/Sudoku/wiki/Pseudo-Code-Convention)
 * C# 语法选讲
   * C# 7
     * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
