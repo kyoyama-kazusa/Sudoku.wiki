@@ -82,11 +82,17 @@ In this section, you'll find the code analyzers and fixers about this solution. 
 * [什么是语义分析器](https://github.com/SunnieShine/Sudoku/wiki/What-Is-A-Code-Analyzer)
 * [分类表](https://github.com/SunnieShine/Sudoku/wiki/Code-Analysis-Table)
 
+
+
 ## C# 语法选讲 (Language Features)
 
 This section provides you with newer C# programming language features and their details. If you don't know when or how to use them, see them below.
 
 本节提供 C# 一些新语法的内容讲解。如果你不是很会用，或者不知道啥时候用的话，那就看链接吧。
+
+Please note that **NOT ALL** language features will be introduced below. I'll only introduce some useful for me or this solution, or powerful features.
+
+请注意**并不是所有的**语言特性都会介绍。我只介绍一些对我或整个解决方案有用的、或者是强大的特性。
 
 * C# 7
   * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
