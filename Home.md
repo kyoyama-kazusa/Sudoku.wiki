@@ -8,6 +8,12 @@ Basic Pages:
 
 * [**How to compile the solution (如何编译代码)**](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
 
+Update Logs:
+
+更新日志：
+
+*[更新日志](https://github.com/SunnieShine/Sudoku/wiki/Update-Log)
+
 Language Features:
 
 语言特性：
