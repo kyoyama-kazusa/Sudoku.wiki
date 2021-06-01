@@ -276,7 +276,36 @@ delegate* managed<void*, nuint, nuint, delegate* unmanaged[Cdecl]<void*, void*, 
 另外，我们其实都知道，这个根据调用平台来确定函数的调用约定，因此我们其实可以省略这里的 `__cdecl`，所以，代码整体这么写其实也没问题：
 
 ```csharp
-using System;using System.Runtime.InteropServices;unsafe{    int[] arr = { 3, 8, 1, 6, 5, 4, 7, 2, 9 };    delegate*<void*, nuint, nuint, delegate* unmanaged<void*, void*, int>, void> p = &qsort;    fixed (int* pArr = arr)    {        p(pArr, 9, sizeof(int), &cmp);    }    [UnmanagedCallersOnly]    static int cmp(void* l, void* r) => *(int*)l - *(int*)r;    for (int i = 0; i < 9; i++)    {        Console.Write(arr[i]);    }}[DllImport("MSVCP60", CallingConvention = CallingConvention.Cdecl)]static unsafe extern void qsort(    void* arr,    nuint nitems,    nuint size,    delegate* unmanaged<void*, void*, int> comparison);
+using System;
+using System.Runtime.InteropServices;
+
+unsafe
+{
+    int[] arr = { 3, 8, 1, 6, 5, 4, 7, 2, 9 };
+
+    delegate*<void*, nuint, nuint, delegate* unmanaged<void*, void*, int>, void> p = &qsort;
+
+    fixed (int* pArr = arr)
+    {
+        p(pArr, 9, sizeof(int), &cmp);
+    }
+
+    [UnmanagedCallersOnly]
+    static int cmp(void* l, void* r) => *(int*)l - *(int*)r;
+
+    for (int i = 0; i < 9; i++)
+    {
+        Console.Write(arr[i]);
+    }
+}
+
+[DllImport("MSVCP60", CallingConvention = CallingConvention.Cdecl)]
+static unsafe extern void qsort(
+    void* arr,
+    nuint nitems,
+    nuint size,
+    delegate* unmanaged<void*, void*, int> comparison
+);
 ```
 
 注意去掉的三处地方。第一个是函数指针 `p` 的类型，第四个参数的 `[Cdecl]` 没了；第二个是 `[UnmanagedCallersOnly]` 的 `CallConv` 属性赋值表达式没了；第三个是下方函数 `qsort` 声明的第四个参数里，`[Cdecl]` 没了。去掉这些，编译器就会自动检测和确定，这里 `qsort` 属于什么平台，用什么平台下的默认调用转换了。之前就说过，C 语言默认的函数就是 `__cdecl` 的，所以我们就不必写这些东西了，缺省就是 `__cdecl`。
