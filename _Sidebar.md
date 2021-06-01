@@ -13,11 +13,12 @@
   * API 介绍
     * [条件编译符号介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-About-Conditional-Compilation-Symbols)
     * [条件编译符号列表](https://github.com/SunnieShine/Sudoku/wiki/List-Of-Conditional-Compilation-Symbols)
-    * [使用 `SudokuGrid` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
+    * [`SudokuGrid` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
     * [`SudokuGrid` 结构的格式串](https://github.com/SunnieShine/Sudoku/wiki/Formats-Of-SudokuGrid)
     * [`SudokuGrid` 结构和 LINQ](https://github.com/SunnieShine/Sudoku/wiki/SudokuGrid-LINQ-Operations)
-    * [使用 `Cells` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-Cells)
-    * [使用 `AnalysisResult` 记录类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Record-Class-AnalysisResult)
+    * [`Cells` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-Cells)
+    * [`AnalysisResult` 记录类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Record-Class-AnalysisResult)
+    * [`CodeCounter` 类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Class-CodeCounter)
   * API 使用
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
     * [数独盘面格式串支持情况](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
