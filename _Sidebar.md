@@ -16,6 +16,7 @@
     * [使用 `SudokuGrid` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
     * [`SudokuGrid` 结构的格式串](https://github.com/SunnieShine/Sudoku/wiki/Formats-Of-SudokuGrid)
     * [`SudokuGrid` 结构和 LINQ](https://github.com/SunnieShine/Sudoku/wiki/SudokuGrid-LINQ-Operations)
+    * [使用 `Cells` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-Cells)
   * API 使用
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
     * [数独盘面格式串支持情况](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
