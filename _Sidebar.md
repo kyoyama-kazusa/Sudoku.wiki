@@ -24,6 +24,7 @@
     * 异常
       * [`AssemblyFailedToLoadException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-AssemblyFailedToLoadException)
       * [`FailedToFillValueException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-FailedToFillValueException)
+      * [`InvlidPuzzleException` 异常](https://github.com/SunnieShine/Sudoku/wiki/Exception-InvlidPuzzleException)
   * API 使用
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
     * [数独盘面格式串支持情况](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
