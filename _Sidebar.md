@@ -5,3 +5,5 @@
     * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
   * C# 8
     * [可空引用类型](https://github.com/SunnieShine/Sudoku/wiki/Nullable-Reference-Types)
+  * 综合内容
+    * [模式匹配](https://github.com/SunnieShine/Sudoku/wiki/Pattern-Matching)
