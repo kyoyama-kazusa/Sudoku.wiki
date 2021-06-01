@@ -14,7 +14,7 @@ Welcome to the **Sudoku** wiki! Some pages only support Chinese... I'm sorry for
   * [V0.5](https://github.com/SunnieShine/Sudoku/wiki/Version-0.5)
 * 基本内容
   * 解决方案介绍
-    * [**How to compile the solution (如何编译代码)**](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
+    * [**如何编译代码 (How to compile the solution)**](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
     * [文件夹介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-Of-All-Folders)
     * [数独解题技巧和算法支持](https://github.com/SunnieShine/Sudoku/wiki/Technique-Supports)
     * [程序热键（快捷键）](https://github.com/SunnieShine/Sudoku/wiki/Program-Hotkeys)
