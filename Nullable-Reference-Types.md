@@ -172,13 +172,15 @@ char c = i[2];
 显然，这是会错的。所以，这产生了语义层面的 bug。我们应当尽量少使用 `!` 符号，而更多用在正确的地方。而且，哪怕原本类型就是 `string`，编译器依然会报错。
 
 ```csharp
-object o = "Hello";string s = o as string; // Complier warning...
+object o = "Hello";
+string s = o as string; // Complier warning...
 ```
 
 这是因为编译器仅检查类型，它发现 `o` 是 `object` 时，就不会再往下查看具体 `o` 装的是什么类型的数据了，于是在使用 `as` 转换时，完全可能产生 `null` 结果，所以报错。此时我们不得不使用 `!` 后缀运算符：
 
 ```csharp
-object o = "Hello";string s = (o as string)!;
+object o = "Hello";
+string s = (o as string)!;
 ```
 
 但请注意，刚才说过，如果这里使用 `var` 来表示类型的话，如果不加 `!` 后缀运算符，将会被识别为 `string?` 而不是 `string`。
@@ -194,7 +196,32 @@ object o = "Hello";string s = (o as string)!;
 考虑如下 API。我们把刚才的 `Point` 类的 `Parse` 方法转换为 `TryParse` 方法，让它返回 `bool` 数值，而结果从参数返回。那么
 
 ```csharp
-public static bool Parse(string str, out Point? result){    // `(a, b)` form is correct,    // so we use regular expression to get `a` and `b`.    var regex = new Regex(@"\(\d+,\s*\d+\)");    var match = regex.Match(str);    if (match.Success)    {        // Parse successfully.        var valRegex = new Regex(@"\d+");        var matches = regex.Matches(match.Value);        var s1 = matches[0].Value;        var s2 = matches[1].Value;        // Return the correct answer.        result = new Point(int.Parse(s1), int.Parse(s2));        return true;    }    else    {        // Parse failed, it will return null value        // to tell user the parsing operation has failed.        result = null;        return false;    }}
+public static bool Parse(string str, out Point? result)
+{
+    // `(a, b)` form is correct,
+    // so we use regular expression to get `a` and `b`.
+    var regex = new Regex(@"\(\d+,\s*\d+\)");
+    var match = regex.Match(str);
+    if (match.Success)
+    {
+        // Parse successfully.
+        var valRegex = new Regex(@"\d+");
+        var matches = regex.Matches(match.Value);
+        var s1 = matches[0].Value;
+        var s2 = matches[1].Value;
+
+        // Return the correct answer.
+        result = new Point(int.Parse(s1), int.Parse(s2));
+        return true;
+    }
+    else
+    {
+        // Parse failed, it will return null value
+        // to tell user the parsing operation has failed.
+        result = null;
+        return false;
+    }
+}
 ```
 
 我们只需要变化一点点内容即可。
@@ -202,25 +229,40 @@ public static bool Parse(string str, out Point? result){    // `(a, b)` form is 
 现在，新的问题来了。我们调用的方式是
 
 ```csharp
-Point p;if (TryParse("(1, 3)", out var result))    p = result;else    p = new Point(0, 0);
+Point p;
+if (TryParse("(1, 3)", out var result))
+    p = result;
+else
+    p = new Point(0, 0);
 ```
 
 这样显然是不会有问题的，首先，返回为 `true` 时，意味着 `result` 此时肯定不为 `null`，所以可以安全赋值过去，但编译器由于发现 `result` 是 `Point?` 的，所以会报错。于是此时我们不得不使用 `!`。
 
 ```csharp
-Point p;if (TryParse("(1, 3)", out var result))    p = result!;else    p = new Point(0, 0);
+Point p;
+if (TryParse("(1, 3)", out var result))
+    p = result!;
+else
+    p = new Point(0, 0);
 ```
 
 这样是没有错误的。但我们发现，这种写法是受到返回值的约束。当返回值为 `true`，这个 `out` 参数肯定是不为空的。所以我们可以把 API 改变一下。
 
 ```csharp
-public static bool Parse(string str, [NotNullWhen(returnValue: true)] out Point? result){    // Same as before.}
+public static bool Parse(string str, [NotNullWhen(returnValue: true)] out Point? result)
+{
+    // Same as before.
+}
 ```
 
 我们在第二个参数前面加上特性：`[NotNullWhen(returnValue: true)]`，那么这个 `result` 在编译器层面就会认为，当返回值为 `true` 时，这个参数值一定不会为空。所以，我们一旦用了这个模式书写代码，那么调用方就不用写 `!` 了：
 
 ```csharp
-Point p;if (TryParse("(1, 3)", out var result))    p = result; // Correct now.else    p = new Point(0, 0);
+Point p;
+if (TryParse("(1, 3)", out var result))
+    p = result; // Correct now.
+else
+    p = new Point(0, 0);
 ```
 
 > 可见，这个特性用于保证**输出**的数据信息。如果你把它拿来用到赋值的上面，那么这个特性将会什么用都没有。
@@ -232,7 +274,13 @@ Point p;if (TryParse("(1, 3)", out var result))    p = result; // Correct now.el
 下面我们来看另外一个特性。这个特性表示我们给的数值是允许为 `null` 的。它虽然标记在属性上，但它一般起效的时候是属性的 setter 或参数上。
 
 ```csharp
-[AllowNull]public string Name{    get { return name; }        set { name = Name ?? "DefaultName"; }}
+[AllowNull]
+public string Name
+{
+    get { return name; }
+    
+    set { name = Name ?? "DefaultName"; }
+}
 ```
 
 这样的话，这个 setter 原本应该赋值为 `string` 的，但编译器此时允许你为其赋 `null` 进去。
@@ -248,7 +296,10 @@ Point p;if (TryParse("(1, 3)", out var result))    p = result; // Correct now.el
 思考一下，当我们使用一个泛型是很普通的类型时，如果它为 `null` 了怎么办？
 
 ```csharp
-public static T FirstOrDefault<T>(this IEnumerable<T> source, Precicate<T> predicate){    // Code...}
+public static T FirstOrDefault<T>(this IEnumerable<T> source, Precicate<T> predicate)
+{
+    // Code...
+}
 ```
 
 比如这个例子，它是 [Linq](https://source.dot.net/#System.Linq/System/Linq/First.cs,8087366974af11d2,references) 代码里的一个部分。这个方法是用于查找一个类型为 `T` 的集合 `source` 里，第一个满足 `predicate` 给定条件的项。当找到结果后，返回值为这个值；但没有找到结果的时候，返回值将为这个类型的默认值：值类型则是对应的默认结果，而引用类型则默认为 `null`。
@@ -258,13 +309,52 @@ public static T FirstOrDefault<T>(this IEnumerable<T> source, Precicate<T> predi
 编译器的说法是有道理的。因为我们的值类型和引用类型的行为不同，值类型的可空，是将其翻译为另外一个类型 `Nullable<T>`，而引用类型则完全没有变化类型，只是告诉编译器它可空而已。如果我们“妄自”添加问号在类型上面的话，值类型和引用类型的处理方式都不同，那么后续交给程序，它并不知道这个类型此时是值类型还是引用类型，那后续有应该该怎么做呢？这是很复杂的一个问题。所以，我们临时给出的解决方案是，为这个返回值添加一个特性：`MaybeNullAttribute` 来表示这个返回值是可空的：
 
 ```csharp
-[return: MaybeNull]public static T FirstOrDefault<T>(this IEnumerable<T> source, Precicate<T> predicate){    // Code...}
+[return: MaybeNull]
+public static T FirstOrDefault<T>(this IEnumerable<T> source, Precicate<T> predicate)
+{
+    // Code...
+}
 ```
 
 这样的话，编译器就能明白，此处的这个泛型返回值对应的类型，会依据值类型和引用类型分情况处理。引用类型下，就会产生警告。实际上，这个方法调用的是另外一个方法：`TryGetFirst`。它的源代码我也复制出来。
 
 ```csharp
-[return: MaybeNull]private static TSource TryGetFirst<T>(this IEnumerable<T>? source, Predicate<T>? predicate, out bool found){    if (source is null)    {        ThrowHelper.ThrowArgumentNullException(ExceptionArgument.source);    }    if (predicate is null)    {        ThrowHelper.ThrowArgumentNullException(ExceptionArgument.predicate);    }    if (source is OrderedEnumerable<T> ordered)    {        // Check the type is OrderedEnumerable<T> or not.        // If so, the code will be simplified a bit.        return ordered.TryGetFirst(predicate, out found);    }    // Iterate on source.    foreach (T element in source)    {        // If satisfying the predicate...        if (predicate(element))        {            // Return the result.            found = true;            return element;        }    }    // Failed to find.    found = false;    return default!; // The value may be null when the value is a reference type.}
+[return: MaybeNull]
+private static TSource TryGetFirst<T>(this IEnumerable<T>? source, Predicate<T>? predicate, out bool found)
+{
+    if (source is null)
+    {
+        ThrowHelper.ThrowArgumentNullException(ExceptionArgument.source);
+    }
+
+    if (predicate is null)
+    {
+        ThrowHelper.ThrowArgumentNullException(ExceptionArgument.predicate);
+    }
+
+    if (source is OrderedEnumerable<T> ordered)
+    {
+        // Check the type is OrderedEnumerable<T> or not.
+        // If so, the code will be simplified a bit.
+        return ordered.TryGetFirst(predicate, out found);
+    }
+
+    // Iterate on source.
+    foreach (T element in source)
+    {
+        // If satisfying the predicate...
+        if (predicate(element))
+        {
+            // Return the result.
+            found = true;
+            return element;
+        }
+    }
+
+    // Failed to find.
+    found = false;
+    return default!; // The value may be null when the value is a reference type.
+}
 ```
 
 希望你能感受一下，这个特性在代码里起到的作用。
@@ -280,13 +370,19 @@ public static T FirstOrDefault<T>(this IEnumerable<T> source, Precicate<T> predi
 在 .NET 提供的数据结构的代码里，某个数据结构需要进行扩容，此时为了保证容量，会调用下面这样的代码：
 
 ```csharp
-// Messages has the default value (null) when EnsureCapacity is called:EnsureCapacity<string>(ref storage, 10);// Messages is not null.EnsureCapacity<string>(storage, 50);
+// Messages has the default value (null) when EnsureCapacity is called:
+EnsureCapacity<string>(ref storage, 10);
+// Messages is not null.
+EnsureCapacity<string>(storage, 50);
 ```
 
 如果原本是一个数组的话，我们可以为 API 设计为这样：
 
 ```csharp
-public void EnsureCapacity<T>([NotNull] ref T[]? storage, int size){    // Code...}
+public void EnsureCapacity<T>([NotNull] ref T[]? storage, int size)
+{
+    // Code...
+}
 ```
 
 此时来告诉编译器，在传参时，是不允许为 `null` 赋值过去的，但最后 `storage` 可以为 `null`，并是否为 `null` 将在 API 设计的代码里决定，而不是外界。
@@ -302,7 +398,8 @@ public void EnsureCapacity<T>([NotNull] ref T[]? storage, int size){    // Code.
 考虑如下代码。我们假设要写一个 DNS 解析的服务。我们需要返回一个根域名服务器的地址，用字符串表示，而参数表示当前主机的地址。但如果参数为空，显然返回值就应为空，因为主机都没有，那么对应的根域名服务器肯定也就为空了，返回值此时的可空行为是和参数 `url` 是一样的，所以我们为返回值设定 `NotNullIfNotNullAttribute` 特性，来告诉编译器，返回值在参数 `url` 不为空的时候不为空。
 
 ```csharp
-[return: NotNullIfNotNull("url")]string? GetTopLevelDomainFromFullUrl(string? url);
+[return: NotNullIfNotNull("url")]
+string? GetTopLevelDomainFromFullUrl(string? url);
 ```
 
 虽然有点绕，但意思应该是清晰的。
