@@ -1,7 +1,11 @@
 * 基本内容
   * [如何编译整个解决方案](https://github.com/SunnieShine/Sudoku/wiki/How-To-Compile-The-Solution)
 * 更新
-  * [更新日志](https://github.com/SunnieShine/Sudoku/wiki/Update-Log)
+  * [0.1](https://github.com/SunnieShine/Sudoku/wiki/Version-0.1)
+  * [0.2](https://github.com/SunnieShine/Sudoku/wiki/Version-0.2)
+  * [0.3](https://github.com/SunnieShine/Sudoku/wiki/Version-0.3)
+  * [0.4](https://github.com/SunnieShine/Sudoku/wiki/Version-0.4)
+  * [0.5](https://github.com/SunnieShine/Sudoku/wiki/Version-0.5)
 * C# 语法选讲
   * C# 7
     * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
