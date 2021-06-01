@@ -2,4 +2,4 @@
   * [如何编译整个解决方案](https://github.com/SunnieShine/Sudoku/wiki/How-to-compile-the-solution)
 * C# 语法选讲
   * C# 7
-    * 引用结构
+    * [引用结构](https://github.com/SunnieShine/Sudoku/wiki/Ref-Struct)
