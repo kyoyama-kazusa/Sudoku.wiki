@@ -26,7 +26,7 @@ try
 {
     // Do something that uses 'grid'.
 }
-catch (InvlidPuzzleException ex)
+catch (InvalidPuzzleException ex)
 {
 #if CONSOLE
     Console.WriteLine(ex.Message);
@@ -45,7 +45,7 @@ try
 {
     // Do something that uses 'grid'.
 }
-catch (InvlidPuzzleException ex) when (ex.Reason is not null)
+catch (InvalidPuzzleException ex) when (ex.Reason is not null)
 {
 #if CONSOLE
     Console.WriteLine($"The grid is invalid because {ex.Reason}.");
