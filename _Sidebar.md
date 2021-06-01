@@ -15,9 +15,9 @@
       * [条件编译符号介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-About-Conditional-Compilation-Symbols)
       * [条件编译符号列表](https://github.com/SunnieShine/Sudoku/wiki/List-Of-Conditional-Compilation-Symbols)
     * `SudokuGrid` 结构
-      * [`SudokuGrid` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
-      * [`SudokuGrid` 结构的格式串](https://github.com/SunnieShine/Sudoku/wiki/Formats-Of-SudokuGrid)
-      * [`SudokuGrid` 结构和 LINQ](https://github.com/SunnieShine/Sudoku/wiki/SudokuGrid-LINQ-Operations)
+      * [该类型的介绍](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-SudokuGrid)
+      * [该类型的格式串](https://github.com/SunnieShine/Sudoku/wiki/Formats-Of-SudokuGrid)
+      * [该类型和 LINQ](https://github.com/SunnieShine/Sudoku/wiki/SudokuGrid-LINQ-Operations)
     * [`Cells` 结构](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Struct-Cells)
     * [`AnalysisResult` 记录类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Record-Class-AnalysisResult)
     * [`CodeCounter` 类](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Class-CodeCounter)
