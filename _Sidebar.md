@@ -12,6 +12,7 @@
     * [程序热键（快捷键）](https://github.com/SunnieShine/Sudoku/wiki/Program-Hotkeys)
   * API 介绍
     * [条件编译符号介绍](https://github.com/SunnieShine/Sudoku/wiki/Introduction-About-Conditional-Compilation-Symbols)
+    * [条件编译符号列表](https://github.com/SunnieShine/Sudoku/wiki/List-Of-Conditional-Compilation-Symbols)
   * API 使用
     * [如何使用解题功能](https://github.com/SunnieShine/Sudoku/wiki/How-To-Use-Code-To-Solve-Sudokus)
     * [数独盘面格式化字符串介绍](https://github.com/SunnieShine/Sudoku/wiki/Sudoku-Grid-Format-Supports)
