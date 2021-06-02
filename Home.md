@@ -81,6 +81,7 @@ In this section, you'll find the code analyzers and fixers about this solution. 
 
 * [什么是语义分析器](https://github.com/SunnieShine/Sudoku/wiki/What-Is-A-Code-Analyzer)
 * [分类表](https://github.com/SunnieShine/Sudoku/wiki/Code-Analysis-Table)
+* [代码分析规则集](https://github.com/SunnieShine/Sudoku/wiki/Code-Analysis-Rule-List)
 
 
 
