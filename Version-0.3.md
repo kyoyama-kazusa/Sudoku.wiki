@@ -8,10 +8,10 @@ https://github.com/SunnieShine/Sudoku/releases/tag/v2021.3.13-beta
 
 ### Bug 修复
 
-* JE 里，在检查共轭对和 AHS 的时候，条件位置写错导致所有输入都永真；（[#I39YE9](https://gitee.com/SunnieShine/Sudoku/issues/I39YE9)）
-* 在导出序列的时候，由于忘记初始化导致序列里的数据被取出垃圾数据，进而导致输出出现内存的严重错误；（[#I39YK6](https://gitee.com/SunnieShine/Sudoku/issues/I39YK6)）
-* `Candidates` 类的 `operator ~` 运算符的运算 bug 导致 `Count` 属性计算错误，进而使得严重的内存溢出问题；（[#I3AAW1](https://gitee.com/SunnieShine/Sudoku/issues/I3AAW1)）
-* `Cells` 也存在和 `Candidates` 一样的内存溢出问题，不过不是在 `operator ~` 里，而是构造器 `.ctor(IEnumerable<int>)` 和 `.ctor(ReadOnlySpan<int>)` 里。（[#I3ACBR](https://gitee.com/SunnieShine/Sudoku/issues/I3ACBR)）
+* JE 里，在检查共轭对和 AHS 的时候，条件位置写错导致所有输入都永真；（#103）
+* 在导出序列的时候，由于忘记初始化导致序列里的数据被取出垃圾数据，进而导致输出出现内存的严重错误；（#104）
+* `Candidates` 类的 `operator ~` 运算符的运算 bug 导致 `Count` 属性计算错误，进而使得严重的内存溢出问题；（#106）
+* `Cells` 也存在和 `Candidates` 一样的内存溢出问题，不过不是在 `operator ~` 里，而是构造器 `.ctor(IEnumerable<int>)` 和 `.ctor(ReadOnlySpan<int>)` 里。（#107）
 
 ### 添加
 
@@ -23,7 +23,7 @@ https://github.com/SunnieShine/Sudoku/releases/tag/v2021.3.13-beta
 * 添加 `ValueStringBuilder` 引用结构，是轻量级 `StringBuilder` 的实现版本，仅用于临时数据导出和字符串构建；
 * 添加 `Cells.operator *(in Cells, in Cells)` 运算符重载用来调用 `(a & b).PeerIntersection & b` 语法；
 * 添加 `Cells.operator /(in Cells, int)` 运算符重载用来表示和计算指定区域下 `Cells` 实例表里存储的所有元素的是否记录的情况掩码（原 `GetSubviewMask` 方法）；
-* 添加了更多的注释文字到技巧的搜索器上，用来帮助理解算法（[#I3AJ2Y](https://gitee.com/SunnieShine/Sudoku/issues/I3AJ2Y)）；
+* 添加了更多的注释文字到技巧的搜索器上，用来帮助理解算法（#108）；
 * 添加技巧“UR + 守护者”和“AR + 排除法”。
 
 ### 删除
@@ -41,12 +41,12 @@ https://github.com/SunnieShine/Sudoku/releases/tag/v2021.3.13-beta
 * 修改 `Sudoku.Data.Collections.DigitCollection..ctor(short)` 构造器的访问修饰符为 `public`；
 * 将 `SudokuGridEx.Deconstruct(this in SudokuGrid, out Cells, out Cells, out Cells[], out Cells[])` 改成非扩展实例方法；
 * 将 `SudokuGridEx.Exists(this in SudokuGrid, int, int)` 改成非扩展实例方法；
-* 修改执行逻辑，将 `ComplexFishStepSearcher` 改为只有快速解题模式下才启用（[#I2NUU5](https://gitee.com/Sunnie-Shine/Sudoku/issues/I2NUU5)）；
+* 修改执行逻辑，将 `ComplexFishStepSearcher` 改为只有快速解题模式下才启用；
 * 把 `Algorithm.Swap<T>(T*, T*)` 移动到 `Pointer.Swap<T>(T*, T*)`；
 * 修改 `short Algorithm.CreateBitsInt16(int[])` 的访问修饰符为 `private`；
 * 修改 `short Algorithm.CreateBitsInt16(short[])` 的访问修饰符为 `private`；
 * 移动 `Algorithms.GetMaskSubsets` 方法到 `Sudoku.Solving.Extensions.Algorithms` 类里；
-* 修改 `TextResources` 类为非静态类，并继承自 `DynamicObject` 抽象类（[#I2P8H9](https://gitee.com/Sunnie-Shine/Sudoku/issues/I2P8H9)）；
+* 修改 `TextResources` 类为非静态类，并继承自 `DynamicObject` 抽象类（#99）；
 * 修改 `AnalysisResult` 记录的 `Additional` 属性接收类型为 `object?`，原本是 `string?`；
 * 修改 `ManualSolver` 抛出异常的时候的信息：原本 `ManualSolver` 在产生错误信息的时候，会导致异常，此时录入的 `AnalysisResult` 对象会把错误步骤的字符串录入，现在改成对象本身；
 * 变动 `Candidates` 数据结构底层的实现：原本用的是一个 `fixed` 数组，现在改成 `long` 的一系列字段。这样可以避免调试器无法识别缓冲区导致无法正确显示结果的问题；
