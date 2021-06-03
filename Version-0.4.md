@@ -8,10 +8,10 @@ https://github.com/SunnieShine/Sudoku/releases/tag/v2021.4.14-beta
 
 ### Bug 修复
 
-* `MathEx.Min` 算法的代码写错了（[#I3BKJ0](https://gitee.com/SunnieShine/Sudoku/issues/I3BKJ0)）；
+* `MathEx.Min` 算法的代码写错了（#117）；
 * 修复部分文档注释的失效链接、错误描述或者单词打错，以及一些没有意义的描述；
-* 由于调用方法的问题，导致导出分析文本的过程中，不论你默认是什么语言，都会被自动切换成英语（[#I3BWCU](https://gitee.com/SunnieShine/Sudoku/issues/I3BWCU)）；
-* 在解析数独盘面的代码的时候，如果盘面是无法解析成功的话，会直接抛出 `ArgumentOutOfRangeException` 异常（原本期望情况是返回 `SudokuGrid.Undefined`）（[#I3D3P5](https://gitee.com/SunnieShine/Sudoku/issues/I3D3P5)）。
+* 由于调用方法的问题，导致导出分析文本的过程中，不论你默认是什么语言，都会被自动切换成英语（#110）；
+* 在解析数独盘面的代码的时候，如果盘面是无法解析成功的话，会直接抛出 `ArgumentOutOfRangeException` 异常（原本期望情况是返回 `SudokuGrid.Undefined`）（#111）。
 
 ### 增加
 
