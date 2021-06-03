@@ -3,6 +3,7 @@
 ### Bug 修复
 
 * 对于 BUG + n 技巧，无法显示出真数的信息（[#I3PJ3V](https://gitee.com/SunnieShine/Sudoku/issues/I3PJ3V)）。
+* 分析器 bug 导致解构函数的代码分析器不起作用（#115）。
 
 ### 增加
 
