@@ -4,8 +4,8 @@
 
 下面陈列所有代码分析规则的整合内容，以表格形式呈现。
 
-| 编号   | 严重性（诊断级别） | 诊断类别                  | 是否包含修补器 |
-| ------ | ------------------ | ------------------------- | -------------- |
+| 编号   | 严重性（诊断级别）    | 诊断类别                   | 是否包含修补器  |
+| ------ | ------------------- | ------------------------- | -------------- |
 | SD0101 | ❌                  | StaticTechniqueProperties | ✔              |
 | SD0102 | ❌                  | StaticTechniqueProperties |                |
 | SD0103 | ❌                  | StaticTechniqueProperties |                |
@@ -21,19 +21,19 @@
 | SD0205 | ❌                  | Usage                     |                |
 | SD0206 | ❌                  | ResourceDictionary        |                |
 | SD0301 | ❌                  | Usage                     |                |
-| SD0302 | ℹ                  | Usage                     |                |
-| SD0303 | ⚠                  | Performance               |                |
-| SD0304 | ℹ                  | Usage                     |                |
+| SD0302 | ℹ                  | Usage                     | ✔              |
+| SD0303 | ⚠                  | Performance               | ✔              |
+| SD0304 | ℹ                  | Usage                     | ✔              |
 | SD0305 | ❌                  | Usage                     |                |
-| SD0306 | ⚠                  | Usage                     |                |
-| SD0307 | ℹ                  | Usage                     |                |
-| SD0308 | ⚠                  | Usage                     |                |
-| SD0309 | ℹ                  | Usage                     |                |
+| SD0306 | ⚠                  | Usage                     | ✔              |
+| SD0307 | ℹ                  | Usage                     | ✔              |
+| SD0308 | ⚠                  | Usage                     | ✔              |
+| SD0309 | ℹ                  | Usage                     | ✔              |
 | SD0310 | ℹ                  | Usage                     |                |
 | SD0311 | ❌                  | Usage                     |                |
 | SD0401 | ⚠                  | Usage                     |                |
 | SD0402 | ⚠                  | Usage                     |                |
-| SS0101 | ⚠                  | Performance               |                |
+| SS0101 | ⚠                  | Performance               | ✔              |
 | SS0102 | ⚠                  | Usage                     |                |
 | SS0201 | ❌                  | Performance               |                |
 | SS0301 | ⚠                  | Performance               |                |
@@ -41,7 +41,7 @@
 | SS0402 | ⚠                  | Design                    |                |
 | SS0403 | ℹ                  | Design                    |                |
 | SS0501 | ⚠                  | Design                    |                |
-| SS0502 | ⚠                  | Design                    |                |
+| SS0502 | ⚠                  | Design                    | ✔              |
 | SS0503 | ⚠                  | Design                    |                |
 | SS0504 | ⚠                  | Design                    |                |
 | SS0505 | ⚠                  | Design                    |                |
@@ -85,8 +85,8 @@
 | SS0703 | ℹ                  | Design                    |                |
 | SS0704 | ℹ                  | Design                    |                |
 | SS0705 | ℹ                  | Design                    |                |
-| SS9001 | ℹ                  | Performance               |                |
-| SS9002 | ℹ                  | Usage                     |                |
+| SS9001 | ℹ                  | Performance               | ✔              |
+| SS9002 | ℹ                  | Usage                     | ✔              |
 | SS9003 | ⚠                  | Usage                     |                |
 | SS9004 | ❌                  | Design                    |                |
 
