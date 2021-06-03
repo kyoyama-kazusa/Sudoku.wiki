@@ -86,8 +86,8 @@ https://github.com/SunnieShine/Sudoku/releases/tag/v2021.1.26-beta
 
 ### Bug 修复
 
-* 在撤销一个填数步骤的时候，候选数还原不正确（[#I2DJ7Q](https://gitee.com/Sunnie-Shine/Sudoku/issues/I2DJ7Q)）
-* 每次我按 Escape 想取消选中步骤信息的时候，总是会返回到第一步去（[#I2DKCL](https://gitee.com/Sunnie-Shine/Sudoku/issues/I2DKCL)）
+* 在撤销一个填数步骤的时候，候选数还原不正确（[#I2DJ7Q](https://gitee.com/SunnieShine/Sudoku/issues/I2DJ7Q)）
+* 每次我按 Escape 想取消选中步骤信息的时候，总是会返回到第一步去（[#I2DKCL](https://gitee.com/SunnieShine/Sudoku/issues/I2DKCL)）
 
 ### 增加
 
