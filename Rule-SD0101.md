@@ -18,9 +18,7 @@
 请尝试添加这个属性后，消除此错误。
 
 ```csharp
-//                        ↓ SD0101.
 public sealed class MyStepSearcher : StepSearcher
-//                  ~~~~~~~~~~~~~~
 {
     public override void GetAll(IList<StepInfo> accumulator, in SudokuGrid grid) =>
         throw new NotImplementedException();
