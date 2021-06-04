@@ -9,7 +9,7 @@
 | [SD0101](Rule-SD0101) | ❌                  | StaticTechniqueProperties | ✔              |
 | [SD0102](Rule-SD0102) | ❌                  | StaticTechniqueProperties | ❌              |
 | [SD0103](Rule-SD0103) | ❌                  | StaticTechniqueProperties | ❌              |
-| SD0104 | ❌                  | StaticTechniqueProperties | ❌              |
+| [SD0104](Rule-SD0104) | ❌                  | StaticTechniqueProperties | ❌              |
 | SD0105 | ❌                  | StaticTechniqueProperties | ❌              |
 | SD0106 | ❌                  | StaticTechniqueProperties | ❌              |
 | SD0107 | ❌                  | StaticTechniqueProperties | ❌              |
