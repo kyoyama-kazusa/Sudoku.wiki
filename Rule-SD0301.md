@@ -26,7 +26,7 @@ unsafe
 {
     var grid = SudokuGrid.Empty;
 
-    SudokuGrid.ValueChanged(ref grid, new());
-    SudokuGrid.RefreshingCandidates(ref grid);
+    SudokuGrid.ValueChanged(ref grid, new()); // SD0301.
+    SudokuGrid.RefreshingCandidates(ref grid); // SD0301.
 }
 ```
