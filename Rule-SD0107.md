@@ -18,9 +18,11 @@
 此时，我们必须要为对象赋一个默认数值才是正确的使用。
 
 ```csharp
-//                                     ↓ SD0107.
 public static TechniqueProperties Properties { get; }
-//                                ~~~~~~~~~~
+```
 
+尝试改成类似下面的这样：
+
+```csharp
 public static TechniqueProperties Properties { get; } = new(nameof(Technique.XWing), 32); // OK.
 ```
