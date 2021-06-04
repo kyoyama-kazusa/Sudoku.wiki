@@ -13,7 +13,7 @@
 
 ## 描述
 
-在 [`SD0101`](https://gitee.com/SunnieShine/Sudoku/wikis/SD0101?sort_id=3599824) 里我们说到，一个 `StepSearcher` 类必须拥有 `Properties` 属性。如果访问修饰符不正确，依然不可以。实际上，访问修饰符必须是 `public`，其它的都不行。
+在 [`SD0101`](https://github.com/SunnieShine/Sudoku/wiki/Rule-SD0101) 里我们说到，一个 `StepSearcher` 类必须拥有 `Properties` 属性。如果访问修饰符不正确，依然不可以。实际上，访问修饰符必须是 `public`，其它的都不行。
 
 正确示范：
 
