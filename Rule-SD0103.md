@@ -4,8 +4,8 @@
 
 **错误叙述**：
 
-* **中文**：Properties 属性必须是静态的。
-* **英文**：The property 'Properties' must be static.
+* **中文**：`Properties` 属性必须是静态的。
+* **英文**：The property `Properties` must be `static`.
 
 **级别**：编译器错误
 
