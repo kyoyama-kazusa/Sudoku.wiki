@@ -4,8 +4,8 @@
 
 **错误叙述**：
 
-* **中文**：Properties 属性必须是 public 的。
-* **英文**：The property 'Properties' must be public.
+* **中文**：`Properties` 属性必须是 `public` 的。
+* **英文**：The property `Properties` must be `public`.
 
 **级别**：编译器错误
 
