@@ -8,6 +8,7 @@
 | [`Sudoku.Bot`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Bot) | .NET  5           |        | 机器人项目。这个项目提供了数独相关插件的主要实现模型。       |
 | [`Sudoku.Bot.Console`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Bot.Console) | .NET  5           | 终端   | 控制台项目。这个项目用来和 Mirai 交互，达到机器人发送消息的目的。 |
 | [`Sudoku.CodeGen.BitOperations`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.BitOperations) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `BitOperationsEx` 类的基本操作（扩展方法）。 |
+| [`Sudoku.CodeGen.CodeAnalyzerDefaults`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.CodeAnalyzerDefaults) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动为代码分析器和代码修补器生成固定代码。 |
 | [`Sudoku.CodeGen.Deconstruction`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Deconstruction) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成解构函数。                     |
 | [`Sudoku.CodeGen.DiagnosticInfo`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.DiagnosticInfo) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成分析器的诊断 ID 和分类信息。                     |
 | [`Sudoku.CodeGen.Equality`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Equality) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `Equals` 相等性比较函数。     |
