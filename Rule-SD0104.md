@@ -4,7 +4,7 @@
 
 **错误叙述**：
 
-* **中文**：Properties 属性必须是只读的。
+* **中文**：`Properties` 属性必须是只读的。
 * **英文**：The property `Properties` must be read-only.
 
 **级别**：编译器错误
