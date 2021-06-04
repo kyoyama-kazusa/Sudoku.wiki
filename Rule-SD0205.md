@@ -4,7 +4,7 @@
 
 **错误叙述**：
 
-* **中文**：Current 对象调用的方法 '{0}' 不返回值，而你将其当成右值表达式。
+* **中文**：`Current` 对象调用的方法 '{0}' 不返回值，而你将其当成右值表达式。
 * **英文**：The method returns `void`, but you make it an r-value expression.
 
 **级别**：编译器错误
