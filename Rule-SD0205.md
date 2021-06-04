@@ -23,12 +23,6 @@
 
 ```csharp
 Current.ChangeLanguage(CountryCode.EnUs); // OK.
-
-//                   ↓ SD0205.
-_ = Current.ChangeLanguage(CountryCode.EnUs);
-//  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-//                            ↓ SD0205.
-SomeMethod(Current.ChangeLanguage(CountryCode.EnUs));
-//         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+_ = Current.ChangeLanguage(CountryCode.EnUs); // Wrong.
+SomeMethod(Current.ChangeLanguage(CountryCode.EnUs)); // Wrong.
 ```
