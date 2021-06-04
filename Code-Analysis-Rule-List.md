@@ -44,7 +44,7 @@
 | SS0502 | ⚠                  | Design                    | ✔              |
 | SS0503 | ⚠                  | Design                    | ❌              |
 | SS0504 | ⚠                  | Design                    | ✔              |
-| SS0505 | ⚠                  | Design                    | ❌              |
+| SS0505 | ⚠                  | Design                    | ✔              |
 | SS0506 | ℹ                  | Usage                     | ❌              |
 | SS0507 | ℹ                  | Usage                     | ❌              |
 | SS0508 | ⚠                  | Design                    | ❌              |
