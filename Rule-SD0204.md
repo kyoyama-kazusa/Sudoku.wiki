@@ -23,17 +23,13 @@
 
 ```csharp
 Current.ChangeLanguage(CountryCode.EnUs); // OK.
-
-//                       ↓ SD0204.
-Current.ChangeLanguage("Test");
-//                     ~~~~~~
+Current.ChangeLanguage("Test"); // Wrong.
 ```
 
 另外，分析器甚至不允许你传入 `ref` 和 `out` 关键字，毕竟本来就不需要它们。
+
 ```csharp
 var someValue = CountryCode.EnUs;
 
-//                           ↓ SD0204.
-Current.ChangeLanguage(ref someValue);
-//                     ~~~~~~~~~~~~~
+Current.ChangeLanguage(ref someValue); // Wrong.
 ```
