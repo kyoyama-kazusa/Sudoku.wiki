@@ -7,7 +7,7 @@
 | 编号                  | 严重性（诊断级别） | 诊断类别                  | 是否包含修补器 |
 | --------------------- | ------------------ | ------------------------- | -------------- |
 | [SD0101](Rule-SD0101) | ❌                  | StaticTechniqueProperties | ✔              |
-| [SD0102](Rule-SD0102) | ❌                  | StaticTechniqueProperties | ❌              |
+| [SD0102](Rule-SD0102) | ❌                  | StaticTechniqueProperties | ✔              |
 | [SD0103](Rule-SD0103) | ❌                  | StaticTechniqueProperties | ❌              |
 | [SD0104](Rule-SD0104) | ❌                  | StaticTechniqueProperties | ❌              |
 | [SD0105](Rule-SD0105) | ❌                  | StaticTechniqueProperties | ❌              |
