@@ -4,8 +4,8 @@
 
 **错误叙述**：
 
-* **中文**：从 StepSearcher 派生的类必须拥有 Properties 属性。
-* **英文**：A property named 'Properties' expected.
+* **中文**：从 `StepSearcher` 派生的类必须拥有 `Properties` 属性。
+* **英文**：A property named `Properties` expected.
 
 **级别**：编译器错误
 
