@@ -29,7 +29,7 @@
 | [SD0307](Rule-SD0307) | ℹ                  | Usage                     | ✔              |
 | [SD0308](Rule-SD0308) | ⚠                  | Usage                     | ✔              |
 | [SD0309](Rule-SD0309) | ℹ                  | Usage                     | ✔              |
-| [SD0310](Rule-SD0310) | ℹ                  | Usage                     | ❌              |
+| [SD0310](Rule-SD0310) | ℹ                  | Usage                     | ✔               |
 | [SD0311](Rule-SD0311) | ❌                  | Usage                     | ❌              |
 | [SD0401](Rule-SD0401) | ⚠                  | Usage                     | ❌              |
 | [SD0402](Rule-SD0402) | ⚠                  | Usage                     | ❌              |
