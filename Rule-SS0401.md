@@ -19,9 +19,7 @@
 [Closed]
 enum TestEnum { A, B, C }
 
-//                                        ↓ SS0401.
-for (var f = TestEnum.A; f < TestEnum.C; f++)
-//                                       ~~~
+for (var f = TestEnum.A; f < TestEnum.C; f++) // SS0401.
 {
     Console.WriteLine(f);
 }
