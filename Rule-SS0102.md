@@ -18,5 +18,5 @@
 如果一个字符串里不包含任何的内插部分，那么字符串就不必使用内插前导符号 `$`。
 
 ```csharp
-Console.WriteLine($"Hello, sunnie.");
+Console.WriteLine($"Hello, sunnie."); // SS0102.
 ```
