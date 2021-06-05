@@ -18,6 +18,7 @@
 * 添加 `Sudoku.CodeGen.RefStructDefaults` 项目，用来自动为引用结构生成无意义的重写方法（比如 `Equals` 方法）；
 * 添加 `Sudoku.CodeGen.GetEnumerator` 项目，用于自动生成 `GetEnumerator` 的相关执行方法；
 * 添加 `Sudoku.CodeGen.DiagnosticInfo` 项目，专门为了提供项目分析器的 ID 和分类的类；
+* 添加 `Sudoku.CodeGen.CodeAnalyzerDefaults` 项目，专门为了提供项目分析器和修补器的默认代码生成；
 * 添加 `Sudoku.XmlDocs` 和 `Sudoku.XmlDocs.Console` 项目，用来生成整个解决方案所有项目的文档注释。
 
 ### 修改
