@@ -21,7 +21,7 @@ enum TestEnum
 {
     A = 1,
     B = 2,
-    C = A | B
+    C = A | B,
     D, // SS0402.
 }
 ```
