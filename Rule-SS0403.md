@@ -7,7 +7,9 @@
 * **中文**：枚举类型的字段必须在枚举类型本身标记了 `FlagsAttribute` 特性后，建议把数值显式写出来。
 * **英文**：The `enum` field must holds a explicitly-wroten value if the `enum` is marked `FlagsAttribute`.
 
-**级别**：编译器信息
+**级别**：编译器警告
+
+**警告级别**：1
 
 **类型**：设计（Design）
 
