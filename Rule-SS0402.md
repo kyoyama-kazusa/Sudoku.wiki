@@ -5,7 +5,7 @@
 **错误叙述**：
 
 * **中文**：枚举类型的字段必须在枚举类型本身标记了 `FlagsAttribute` 特性后，必须都是 2 的幂次。
-* **英文**：The enum field must holds a flag value if the enum is marked `FlagsAttribute`.
+* **英文**：The `enum` field must holds a flag value if the `enum` is marked `FlagsAttribute`.
 
 **级别**：编译器警告
 
@@ -19,9 +19,9 @@
 [Flags]
 enum TestEnum
 {
-    A = 1, // SS0402.
-    B = 2, // SS0402.
+    A = 1,
+    B = 2,
     C = A | B,
-    D
+    D = 14 // SS0402.
 }
 ```
