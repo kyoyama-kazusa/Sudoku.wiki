@@ -5,7 +5,7 @@
 **错误叙述**：
 
 * **中文**：解构函数的参数必须用 `out` 修饰。
-* **英文**：All parameters in deconstruction methods should be out parameters.
+* **英文**：All parameters in deconstruction methods should be `out` parameters.
 
 **级别**：编译器警告
 
