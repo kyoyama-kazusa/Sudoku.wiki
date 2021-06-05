@@ -39,7 +39,7 @@
 | [SS0301](Rule-SS0301) | ⚠                  | Performance               | ❌              |
 | [SS0401](Rule-SS0401) | ❌                  | Usage                     | ❌              |
 | [SS0402](Rule-SS0402) | ⚠                  | Design                    | ❌              |
-| [SS0403](Rule-SS0403) | ℹ                  | Design                    | ❌              |
+| [SS0403](Rule-SS0403) | ⚠                  | Design                    | ❌              |
 | [SS0501](Rule-SS0501) | ⚠                  | Design                    | ❌              |
 | [SS0502](Rule-SS0502) | ⚠                  | Design                    | ✔              |
 | [SS0503](Rule-SS0503) | ⚠                  | Design                    | ❌              |
