@@ -11,9 +11,9 @@
 | [SD0103](Rule-SD0103) | ❌                  | StaticTechniqueProperties | ✔              |
 | [SD0104](Rule-SD0104) | ❌                  | StaticTechniqueProperties | ✔              |
 | [SD0105](Rule-SD0105) | ❌                  | StaticTechniqueProperties | ❌              |
-| [SD0106](Rule-SD0106) | ❌                  | StaticTechniqueProperties | ❌              |
-| [SD0107](Rule-SD0107) | ❌                  | StaticTechniqueProperties | ❌              |
-| [SD0108](Rule-SD0108) | ❌                  | StaticTechniqueProperties | ❌              |
+| [SD0106](Rule-SD0106) | ❌                  | StaticTechniqueProperties | ✔              |
+| [SD0107](Rule-SD0107) | ❌                  | StaticTechniqueProperties | ✔              |
+| [SD0108](Rule-SD0108) | ❌                  | StaticTechniqueProperties | ✔              |
 | [SD0201](Rule-SD0201) | ❌                  | ResourceDictionary        | ❌              |
 | [SD0202](Rule-SD0202) | ❌                  | Usage                     | ❌              |
 | [SD0203](Rule-SD0203) | ❌                  | Usage                     | ❌              |
