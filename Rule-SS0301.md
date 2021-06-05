@@ -4,8 +4,8 @@
 
 **错误叙述**：
 
-* **中文**：请使用 'Take({0}).Count() >= {0}' 代替 'Count() >= {0}'。
-* **英文**：Replace 'Count() >= {0}' with 'Take({0}).Count() >= {0}'.
+* **中文**：请使用 `Take({0}).Count() >= {0}` 代替 `Count() >= {0}`。
+* **英文**：Replace `Count() >= {0}` with `Take({0}).Count() >= {0}`.
 
 **级别**：编译器警告
 
