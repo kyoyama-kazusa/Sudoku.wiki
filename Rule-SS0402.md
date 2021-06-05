@@ -19,9 +19,9 @@
 [Flags]
 enum TestEnum
 {
-    A = 1,
-    B = 2,
+    A = 1, // SS0402.
+    B = 2, // SS0402.
     C = A | B,
-    D, // SS0402.
+    D
 }
 ```
