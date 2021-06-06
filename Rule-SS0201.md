@@ -4,8 +4,8 @@
 
 **错误叙述**：
 
-* **中文**：请不要将 '{0}..ctor(void*, int)' 的结果作为方法的返回值。
-* **英文**：The result of the expression '{0}..ctor(void*, int)' can't be the return value as any methods.
+* **中文**：请不要将 `{0}..ctor(void*, int)` 的结果作为方法的返回值。
+* **英文**：The result of the expression `{0}..ctor(void*, int)` can't be the return value as any methods.
 
 **级别**：编译器错误
 
