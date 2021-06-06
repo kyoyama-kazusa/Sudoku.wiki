@@ -32,7 +32,7 @@
 | [SD0310](Rule-SD0310) | ℹ                  | Usage                     | ✔               |
 | [SD0311](Rule-SD0311) | ❌                  | Usage                     | ❌              |
 | [SD0401](Rule-SD0401) | ⚠                  | Usage                     | ❌              |
-| [SD0402](Rule-SD0402) | ⚠                  | Usage                     | ❌              |
+| [SD0402](Rule-SD0402) | ⚠                  | Usage                     | ✔              |
 | [SS0101](Rule-SS0101) | ⚠                  | Performance               | ✔              |
 | [SS0102](Rule-SS0102) | ⚠                  | Usage                     | ❌              |
 | [SS0201](Rule-SS0201) | ❌                  | Performance               | ❌              |
