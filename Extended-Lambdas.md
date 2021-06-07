@@ -36,7 +36,7 @@ var f = ([A] ref int a) => a++;
 如果标记返回值上的话：
 
 ```csharp
-var f = [return: A] (ref int a) => a++;
+var f = [return: A] (ref int a) : int => a++;
 ```
 
 ## 一些分析器语法分析的小问题
