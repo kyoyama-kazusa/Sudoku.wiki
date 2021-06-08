@@ -82,7 +82,7 @@
 | [SS0632](Rule-SS0632) | ℹ                  | Design                    | ❌              |
 | [SS0701](Rule-SS0701) | ℹ                  | Design                    | ✔              |
 | [SS0702](Rule-SS0702) | ℹ                  | Design                    | ✔              |
-| [SS0703](Rule-SS0703) | ℹ                  | Design                    | ❌              |
+| [SS0703](Rule-SS0703) | ℹ                  | Design                    | ✔              |
 | [SS0704](Rule-SS0704) | ℹ                  | Design                    | ❌              |
 | [SS0705](Rule-SS0705) | ℹ                  | Design                    | ❌              |
 | [SS9001](Rule-SS9001) | ℹ                  | Performance               | ✔              |
