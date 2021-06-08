@@ -36,5 +36,5 @@ if (o is { } variable)
 如下的模式匹配都建议转换为 `{ } variable`：
 
 * `o is object variable`
-* `o is not null and variable`
+* `o is not null and var variable`
 * `o is not null && o is var variable` 
