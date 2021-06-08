@@ -40,3 +40,5 @@ switch (o)
         Console.WriteLine(o);
 }
 ```
+
+需要注意的是，`switch` 分两种用法，在 `switch` 语句下，需要替换为 `default`，但在 `switch` 表达式里，会建议你改成 `_ =>`。
