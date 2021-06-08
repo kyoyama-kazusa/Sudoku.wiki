@@ -48,7 +48,7 @@
 | [SS0506](Rule-SS0506) | ℹ                  | Usage                     | ❌              |
 | [SS0507](Rule-SS0507) | ℹ                  | Usage                     | ✔              |
 | [SS0508](Rule-SS0508) | ⚠                  | Design                    | ❌              |
-| [SS0601](Rule-SS0601) | ℹ                  | Design                    | ❌              |
+| [SS0601](Rule-SS0601) | ℹ                  | Design                    | ✔              |
 | [SS0602](Rule-SS0602) | ℹ                  | Design                    | ❌              |
 | [SS0603](Rule-SS0603) | ℹ                  | Design                    | ❌              |
 | [SS0604](Rule-SS0604) | ⚠                  | Design                    | ❌              |
