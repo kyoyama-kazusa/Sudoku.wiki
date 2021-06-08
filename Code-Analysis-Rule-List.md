@@ -80,6 +80,7 @@
 | [SS0630](Rule-SS0630) | ℹ                  | Design                    | ❌              |
 | [SS0631](Rule-SS0631) | ℹ                  | Design                    | ❌              |
 | [SS0632](Rule-SS0632) | ℹ                  | Design                    | ❌              |
+| [SS0633](Rule-SS0633) | ℹ                  | Design                    | ❌              |
 | [SS0701](Rule-SS0701) | ℹ                  | Design                    | ✔              |
 | [SS0702](Rule-SS0702) | ℹ                  | Design                    | ✔              |
 | [SS0703](Rule-SS0703) | ℹ                  | Design                    | ✔              |
