@@ -39,4 +39,4 @@ if (o is { } variable)
 * `o is not null and var variable`
 * `o is not null && o is var variable`
 
-其中第三种因为自带的 `IDE0078` 诊断提供了修补工具，会自动转换为第 2 种类型，因此我们不对最后这种实现单独的语义检测分析。
+其中第三种因为自带的 IDE0078 诊断提供了修补工具，会自动转换为第二种类型，因此我们不对最后这种实现单独的语义检测分析。
