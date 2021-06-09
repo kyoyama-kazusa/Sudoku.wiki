@@ -51,8 +51,8 @@
 | [SS0601](Rule-SS0601) | ℹ                  | Design                    | ✔              |
 | [SS0602](Rule-SS0602) | ℹ                  | Design                    | ✔              |
 | [SS0603](Rule-SS0603) | ℹ                  | Design                    | ✔              |
-| [SS0604](Rule-SS0604) | ⚠                  | Design                    | ❌              |
-| [SS0605](Rule-SS0605) | ℹ                  | Design                    | ❌              |
+| [SS0604](Rule-SS0604) | ⚠                  | Design                    | ✔              |
+| [SS0605](Rule-SS0605) | ℹ                  | Design                    | ✔              |
 | [SS0606](Rule-SS0606) | ℹ                  | Design                    | ❌              |
 | [SS0607](Rule-SS0607) | ℹ                  | Design                    | ❌              |
 | [SS0608](Rule-SS0608) | ⚠                  | Design                    | ❌              |
