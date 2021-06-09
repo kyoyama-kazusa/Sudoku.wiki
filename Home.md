@@ -65,8 +65,8 @@ This section you'll find the details about this solution.
   * [如何添加一个技巧搜索器](How-To-Add-A-Technique-Searcher)
   * [如何添加一个程序设置项](How-To-Add-A-Preference-Item)
 * 老的技巧算法参考
-  * [复杂鱼](Old-Algorithm:-Complex-Fish)
-  * [死亡绽放](Old-Algorithm:-Death-Blossom)
+  * [复杂鱼](github.com/SunniShine/Sudoku/wiki/Old-Algorithm:-Complex-Fish)
+  * [死亡绽放](github.com/SunniShine/Sudoku/wiki/Old-Algorithm:-Death-Blossom)
 * 其它
   * [如何使用机器人项目](How-To-Compile-Bot-Projects)
   * [伪代码约定](Pseudo-Code-Convention)
