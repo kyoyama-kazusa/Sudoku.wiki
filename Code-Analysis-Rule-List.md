@@ -54,9 +54,9 @@
 | [SS0604](Rule-SS0604) | ⚠                  | Design                    | ✔              |
 | [SS0605](Rule-SS0605) | ℹ                  | Design                    | ✔              |
 | [SS0606](Rule-SS0606) | ℹ                  | Design                    | ❌              |
-| [SS0607](Rule-SS0607) | ℹ                  | Design                    | ❌              |
+| [SS0607](Rule-SS0607) | ℹ                  | Design                    | ✔              |
 | [SS0608](Rule-SS0608) | ⚠                  | Design                    | ❌              |
-| [SS0609](Rule-SS0609) | ⚠                  | Design                    | ❌              |
+| [SS0609](Rule-SS0609) | ⚠                  | Design                    | ✔              |
 | [SS0610](Rule-SS0610) | ⚠                  | Design                    | ❌              |
 | [SS0611](Rule-SS0611) | ⚠                  | Design                    | ❌              |
 | [SS0612](Rule-SS0612) | ⚠                  | Design                    | ❌              |
