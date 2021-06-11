@@ -60,10 +60,10 @@
 | [SS0610](Rule-SS0610) | ⚠                  | Design                    | ❌              |
 | [SS0611](Rule-SS0611) | ⚠                  | Design                    | ❌              |
 | [SS0612](Rule-SS0612) | ⚠                  | Design                    | ❌              |
-| [SS0613](Rule-SS0613) | ⚠                  | Design                    | ❌              |
+| [SS0613](Rule-SS0613) | ⚠                  | Design                    | ✔              |
 | [SS0614](Rule-SS0614) | ⚠                  | Design                    | ❌              |
-| [SS0615](Rule-SS0615) | ⚠                  | Design                    | ❌              |
-| [SS0616](Rule-SS0616) | ⚠                  | Design                    | ❌              |
+| [SS0615](Rule-SS0615) | ⚠                  | Design                    | ✔              |
+| [SS0616](Rule-SS0616) | ⚠                  | Design                    | ✔              |
 | [SS0617](Rule-SS0617) | ⚠                  | Design                    | ✔              |
 | [SS0618](Rule-SS0618) | ℹ                  | Design                    | ❌              |
 | [SS0619](Rule-SS0619) | ℹ                  | Design                    | ❌              |
