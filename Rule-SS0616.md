@@ -22,13 +22,15 @@
 if (o == null)
 //  ~~~~~~~~~
 {
+    // ...
 }
 ```
 
-请改成 `is not { }` 语法，或 `is null` 语法来取消该信息提示。
+请改成 `is not { }` 或 `is null` 语法来取消该信息提示。
 
 ```csharp
-if (o is not { })
+if (o is null)
 {
+    // ...
 }
 ```
