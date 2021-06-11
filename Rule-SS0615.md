@@ -5,7 +5,7 @@
 **错误叙述**：
 
 * **中文**：可空值类型请使用 `{ }` 语法来表达判断类型是否可空。
-* **英文**：Please use `{ }` instead of `!= null`, `not null` or `HasValue` in nullable value types.
+* **英文**：Please use `{ }` or `not null` instead of `!= null` or `HasValue` in nullable value types.
 
 **级别**：编译器警告
 
