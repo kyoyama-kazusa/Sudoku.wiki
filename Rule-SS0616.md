@@ -4,7 +4,7 @@
 
 **错误叙述**：
 
-* **中文**：可空引用类型请使用 `{ }` 来表达判断类型是否可空。
+* **中文**：可空引用类型请使用 `{ }` 或 `not null` 模式匹配语法来表达判断类型是否可空。
 * **英文**：Please use `{ }` or `not null` instead of `!= null` in nullable reference types.
 
 **级别**：编译器警告
