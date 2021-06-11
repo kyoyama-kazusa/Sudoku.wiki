@@ -4,8 +4,8 @@
 
 **错误叙述**：
 
-* **中文**：属性模式的空大括号模式 `{ }` 仅对可空类型有匹配含义，因此不建议对不可空类型使用空大括号模式判断；请改成 `var` 模式或别的模式，或删除这个子句。
-* **英文**：The empty-brace property pattern `{ }` will take effects only in nullable types, so we don't suggest you use the pattern to judge non-nullable types; please change the clause to `var` pattern or other valid patterns, or just remove it.
+* **中文**：属性模式的空大括号模式 `{ }` 仅对引用类型和内联变量的声明模式有匹配含义，因此不建议对不可空类型使用空大括号模式判断；请改成 `var` 模式或别的模式，或删除这个子句。
+* **英文**：The empty-brace property pattern `{ }` will take effects only in reference types or value types with variable designations, so we don't suggest you use the pattern to judge non-nullable types; please change the clause to `var` pattern or other valid patterns, or just remove it.
 
 **级别**：编译器警告
 
