@@ -83,7 +83,7 @@
 | [SS0633](Rule-SS0633) | ⚠                  | Design                    | ✔              |
 | [SS0634](Rule-SS0634) | ℹ                  | Design                    | ✔              |
 | [SS0635](Rule-SS0635) | ℹ                  | Design                    | ✔              |
-| [SS0636](Rule-SS0636) | ℹ                  | Design                    | ✔              |
+| [SS0636](Rule-SS0636) | ℹ                  | Design                    | ❌              |
 | [SS0701](Rule-SS0701) | ℹ                  | Design                    | ✔              |
 | [SS0702](Rule-SS0702) | ℹ                  | Design                    | ✔              |
 | [SS0703](Rule-SS0703) | ℹ                  | Design                    | ✔              |
