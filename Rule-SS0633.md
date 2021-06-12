@@ -7,7 +7,7 @@
 * **中文**：模式匹配的 `case var _` 和 `default` 等价。请改成 `default`。
 * **英文**：`case var _` label in a `switch` expression (or statement) is equivalent to the default case (`default:` in `switch` statement and `_ =>` in `switch` expression); try to use `default:` or `_ =>` instead.
 
-**级别**：编译器信息
+**级别**：编译器警告
 
 **类型**：设计（Design）
 
