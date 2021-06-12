@@ -29,9 +29,9 @@ readonly struct S
 如果有如下代码：
 
 ```csharp
-//                 ↓ SS0635.
-if (s is (_a: 30, _b: _))
-//                ~~
+//               ↓ SS0635.
+if (s is (a: 30, b: _))
+//               ~
 {
     Console.WriteLine(nameof(s));
 }
@@ -40,7 +40,7 @@ if (s is (_a: 30, _b: _))
 分析器将建议你删除名字。
 
 ```csharp
-if (s is (_a: 30, _))
+if (s is (a: 30, _))
 {
     Console.WriteLine(nameof(s));
 }
