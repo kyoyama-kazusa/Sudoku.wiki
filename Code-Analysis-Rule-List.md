@@ -74,7 +74,7 @@
 | [SS0624](Rule-SS0624) | ℹ                  | Design                    | ❌              |
 | [SS0625](Rule-SS0625) | ⚠                  | Design                    | ❌              |
 | [SS0626](Rule-SS0626) | ⚠                  | Design                    | ✔              |
-| [SS0627](Rule-SS0627) | 💡                  | Design                    | ❌              |
+| [SS0627](Rule-SS0627) | ℹ                  | Design                    | ❌              |
 | [SS0628](Rule-SS0628) | ⚠                  | Design                    | ❌              |
 | [SS0629](Rule-SS0629) | ⚠                  | Design                    | ❌              |
 | [SS0630](Rule-SS0630) | ℹ                  | Design                    | ❌              |
