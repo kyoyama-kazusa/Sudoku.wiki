@@ -16,7 +16,7 @@
 如题，为了增强可读性，建议写出来参数名。
 
 ```csharp
-record struct Person(string Name, int Age, Gender gender);
+record struct Person(string Name, int Age, Gender Gender);
 ```
 
 如果有如下代码：
