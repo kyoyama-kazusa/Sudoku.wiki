@@ -24,6 +24,6 @@
 | [`Sudoku.Painting`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Painting) | .NET 5            |        | 用于绘制和渲染数独盘面，是 `Sudoku.Drawing` 的代替项目（用于 `Sudoku.UI`）。 |
 | [`Sudoku.Recognition`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Recognition) | .NET 5            |        | 封装了关于识别一个数独图片的相关操作。                       |
 | [`Sudoku.Solving`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Solving) | .NET 5            |        | 解题和题目生成的项目。                                       |
-| [`Sudoku.Windows`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Windows) | .NET 5            | WPF    | WPF 项目，包含 UI 界面和控件。                               |
+| [`Sudoku.Windows`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Windows) | .NET 5            | WPF    | WPF 项目，包含 UI 界面和控件。**已停止维护**               |
 | [`System`](https://github.com/SunnieShine/Sudoku/tree/main/src/System) | .NET 5            |      | 提供 .NET 库内相关的扩展的方法、类和结构。                   |
 | [`required`](https://github.com/SunnieShine/Sudoku/tree/main/src/required) |                   | /    | 一些帮助我们执行和运行的文件也在此文件夹下。                 |
