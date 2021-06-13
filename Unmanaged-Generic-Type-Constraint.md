@@ -75,10 +75,8 @@ public static unsafe bool HasFlag<T>(this T @this, T another) where T : Enum, un
 public static unsafe bool HasFlag<T>(this T @this, T another) where T : Enum, unmanaged =>
     sizeof(T) switch
     {
-        1 or 2 or 4
-        when Unsafe.As<T, int>(ref other) is var i => (Unsafe.As<T, int>(ref @this) & i) == i,
-        8
-        when Unsafe.As<T, long>(ref other) is var l => (Unsafe.As<T, long>(ref @this) & l) == l,
+        1 or 2 or 4 when Unsafe.As<T, int>(ref other) is var i => (Unsafe.As<T, int>(ref @this) & i) == i,
+        8 when Unsafe.As<T, long>(ref other) is var l => (Unsafe.As<T, long>(ref @this) & l) == l,
         _ => throw new ArgumentException(
             "The parameter should be one of the values 1, 2, 4 or 8.",
             nameof(@this)
