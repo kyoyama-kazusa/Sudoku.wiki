@@ -31,12 +31,12 @@
 
 ### 删除
 
-* 删除 `Bot` 和 `Bilibili` 相关的源代码。你放心，这些代码并没有真正删除，只是暂时从这个解决方案里删掉了，我还保存了一份在本地。等待 .NET 6 发布后，我会考虑继续更新到 .NET 6 后再重新放进项目里来。
+* 删除 `Bot` 和 `Bilibili` 相关的源代码。你放心，这些代码并没有真正删除，只是暂时从这个解决方案里删掉了，我还保存了一份在本地。等待 .NET 6 发布后，我会考虑继续更新到 .NET 6 后再重新放进项目里来；
+* 删除 `SUDOKU_GRID_LINQ` 条件编译符号和所有有关 `SudokuGrid` 的 LINQ 相关迭代器的文件。
 
 ### 修改
 
 * **重大修改：所有的项目不再支持 CLS 公共语言标准**（因为各个源代码生成器需要依赖变长参数初始化的特性，而这个东西是不符合 CLS 要求的）；
 * 将注入式语义分析器修改为 VSIX 插件式语义分析器；
 * 把原始 `BitOperations` 的相关代码生成改成用源代码生成器 `Sudoku.CodeGen.BitOperations` 项目自动生成；
-* 将 `Sudoku.CodeGen` 项目里的内容移动到 `Sudoku.CodeGen.KeyedTuple` 项目里；
-* 添加 `SUDOKU_GRID_LINQ` 条件编译符号到所有有关 `SudokuGrid` 的 LINQ 相关迭代器的文件上，于是所有 `SudokuGrid` 有关的 LINQ 操作需要你启用了此符号才能使用了。
+* 将 `Sudoku.CodeGen` 项目里的内容移动到 `Sudoku.CodeGen.KeyedTuple` 项目里。
