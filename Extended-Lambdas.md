@@ -5,15 +5,15 @@ C# 10 开始扩展 Lambda 表达式。C# 3 诞生 Lambda 表达式，基本够�
 
 ## 为 Lambda 指定参数和返回值类型
 
-为了明确 Lambda 的参数和返回值类型，我们发明了一种新的语法。原本的语法规则只能指定参数类型，但返回值类型无法固定。返回值类型使用 `: 类型` 语法表示：
+为了明确 Lambda 的参数和返回值类型，我们发明了一种新的语法。原本的语法规则只能指定参数类型，但返回值类型无法固定。返回值类型直接使用和普通方法的语法一样的、先类型后参数表列的方式表示：
 
 ```csharp
-var f = () : string => null;
+var f = string () => null;
 ```
 
 比如这样。返回值是 `string` 类型。
 
-至于参数类型的声明格式，这个是 Lambda 本来的语法，我就不多说了。
+至于参数类型的声明格式，这个是 Lambda 本来的语法，我就不多说了。因为 Lambda 没有方法名，是即时声明即时使用的一种语法，所以如果你记不住写法，可以尝试在参数表列前面补充一个方法名，还原成一个完整的方法声明签名的模式，来看是不是语法写对了。
 
 ## 为 Lambda 指定特性
 
@@ -36,7 +36,7 @@ var f = ([A] ref int a) => a++;
 如果标记返回值上的话：
 
 ```csharp
-var f = [return: A] (ref int a) : int => a++;
+var f = [return: A] int (ref int a) => a++;
 ```
 
 ## 一些分析器语法分析的小问题
@@ -62,7 +62,7 @@ var f1 = () => default;       // Error
 var f2 = x => { };            // Error
 var f3 = x => x;              // Error
 var f4 = () => 1;             // System.Func<int>
-var f5 = () : string => null; // System.Func<string>
+var f5 = string () => null;   // System.Func<string>
 ```
 
 应该从例子看得出来，前面三个因为无法暗示出参数类型和返回值类型，我们无法得到明确的自然签名；但是后面两个可以。比如 `f4` 变量的 Lambda：`() => 1`，因为返回值是 `int` 类型的字面量，而参数是空的，所以它自动对应无参数返回 `int` 类型的 `Func<int>` 类型；最后一个因为带有返回值类型 `: string`，因此自动对应 `Func<string>`。
@@ -74,10 +74,10 @@ Lambda 表达式还比本地函数简单一点，C# 10 开始允许 Lambda 及�
 ```csharp
 int a = 30;
 
-((ref int a) => { a++; })(ref a);
+(void (ref int a) => a++)(ref a);
 ```
 
-这里的 `(ref int a) => { a++; }` 是一个 Lambda 表达式，然后后面直接跟上一个参数表列就可以直接调用。
+这里的 `(ref int a) => a++` 是一个 Lambda 表达式，然后后面直接跟上一个参数表列就可以直接调用。
 
 但需要注意的是，必须 Lambda 自身有了自然签名才可以直接调用，不然我不知道是啥类型的参数或者返回值。
 
