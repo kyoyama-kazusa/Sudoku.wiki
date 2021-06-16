@@ -89,6 +89,7 @@
 | [SS0703](Rule-SS0703) | ℹ                  | Design                    | ✔              |
 | [SS0704](Rule-SS0704) | ℹ                  | Design                    | ✔              |
 | [SS0705](Rule-SS0705) | ℹ                  | Design                    | ❌              |
+| [SS0706](Rule-SS0706) | ⚠                  | Usage                    | ❌              |
 | [SS9001](Rule-SS9001) | ℹ                  | Performance               | ✔              |
 | [SS9002](Rule-SS9002) | ℹ                  | Usage                     | ✔              |
 | [SS9003](Rule-SS9003) | ⚠                  | Usage                     | ❌              |
