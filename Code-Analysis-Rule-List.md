@@ -94,5 +94,5 @@
 | [SS9002](Rule-SS9002) | ℹ                  | Usage                     | ✔              |
 | [SS9003](Rule-SS9003) | ⚠                  | Usage                     | ❌              |
 | [SS9004](Rule-SS9004) | ❌                  | Design                    | ❌              |
-| [SS9005](Rule-SS9005) | ⚠                  | Design                    | ❌              |
+| [SS9005](Rule-SS9005) | ⚠                  | Design                    | ✔              |
 | [SS9006](Rule-SS9006) | ⚠                  | Design                    | ❌              |
