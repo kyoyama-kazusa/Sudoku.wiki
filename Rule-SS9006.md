@@ -5,7 +5,7 @@
 **错误叙述**：
 
 * **中文**：`: object` 没有意义：因为它是客观事实。
-* **英文**：You don't need to write `: object` because this is always true.
+* **英文**：You don't need to write `: object` because this is always a truth.
 
 **级别**：编译器警告
 
