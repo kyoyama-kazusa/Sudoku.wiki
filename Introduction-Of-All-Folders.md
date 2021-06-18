@@ -7,7 +7,7 @@
 | [`Sudoku.CodeGen.Deconstruction`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Deconstruction) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成解构函数。                     |
 | [`Sudoku.CodeGen.DiagnosticInfo`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.DiagnosticInfo) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成分析器的诊断 ID 和分类信息。                     |
 | [`Sudoku.CodeGen.Equality`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Equality) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `Equals` 相等性比较函数。     |
-| [`Sudoku.CodeGen.Formattable`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Formattable) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `Equals` 相等性比较函数。     |
+| [`Sudoku.CodeGen.Formattable`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Formattable) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `ToString` 相关函数。     |
 | [`Sudoku.CodeGen.GetEnumerator`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.GetEnumerator) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `GetEnumerator` 的迭代器函数。 |
 | [`Sudoku.CodeGen.HashCode`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.HashCode) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `GetHashCode` 哈希码计算函数。 |
 | [`Sudoku.CodeGen.KeyedTuple`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.KeyedTuple) | .NET Standard 2.0 |        | 源代码生成器项目，给项目提供 `KeyedTuple` 记录。             |
