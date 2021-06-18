@@ -40,7 +40,6 @@ This section you'll find the details about this solution.
   * `SudokuGrid` 结构
     * [该类型的介绍](How-To-Use-Struct-SudokuGrid)
     * [该类型的格式串](Formats-Of-SudokuGrid)
-    * [该类型和 LINQ](SudokuGrid-LINQ-Operations)
   * [`Cells` 结构](How-To-Use-Struct-Cells)
   * [`AnalysisResult` 记录类](How-To-Use-Record-Class-AnalysisResult)
   * [`CodeCounter` 类](How-To-Use-Class-CodeCounter)
