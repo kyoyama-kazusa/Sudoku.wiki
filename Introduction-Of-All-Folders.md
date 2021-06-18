@@ -7,6 +7,7 @@
 | [`Sudoku.CodeGen.Deconstruction`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Deconstruction) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成解构函数。                     |
 | [`Sudoku.CodeGen.DiagnosticInfo`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.DiagnosticInfo) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成分析器的诊断 ID 和分类信息。                     |
 | [`Sudoku.CodeGen.Equality`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Equality) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `Equals` 相等性比较函数。     |
+| [`Sudoku.CodeGen.Formattable`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.Formattable) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `Equals` 相等性比较函数。     |
 | [`Sudoku.CodeGen.GetEnumerator`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.GetEnumerator) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `GetEnumerator` 的迭代器函数。 |
 | [`Sudoku.CodeGen.HashCode`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.HashCode) | .NET Standard 2.0 |        | 源代码生成器项目，用于自动生成 `GetHashCode` 哈希码计算函数。 |
 | [`Sudoku.CodeGen.KeyedTuple`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.CodeGen.KeyedTuple) | .NET Standard 2.0 |        | 源代码生成器项目，给项目提供 `KeyedTuple` 记录。             |
@@ -17,7 +18,6 @@
 | [`Sudoku.Debugging`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Debugging) | .NET 5            | 终端   | 仅用于调试代码时。                                           |
 | [`Sudoku.Diagnostics`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Diagnostics) | .NET 5            |        | 封装了诊断整个解决方案的操作，比如检查代码的行数。           |
 | [`Sudoku.Drawing`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Drawing) | .NET 5            |        | 用于绘制和渲染数独盘面。                                     |
-| [`Sudoku.Generating`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Generating) | .NET 5            |        | 用于出题的项目。                                             |
 | [`Sudoku.Globalization`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Globalization) | .NET 5            |        | 封装了国际化交互的操作和一些常数。                           |
 | [`Sudoku.IO`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.IO) | .NET 5            |        | 用于处理数独相关的 IO 操作。                                 |
 | [`Sudoku.Painting`](https://github.com/SunnieShine/Sudoku/tree/main/src/Sudoku.Painting) | .NET 5            |        | 用于绘制和渲染数独盘面，是 `Sudoku.Drawing` 的代替项目（用于 `Sudoku.UI`）。 |
