@@ -28,7 +28,7 @@
 * 添加 `Sudoku.CodeGen.GetEnumerator` 项目，用于自动生成 `GetEnumerator` 的相关执行方法；
 * 添加 `Sudoku.CodeGen.DiagnosticInfo` 项目，专门为了提供项目分析器的 ID 和分类的类；
 * 添加 `Sudoku.CodeGen.CodeAnalyzerDefaults` 项目，专门为了提供项目分析器和修补器的默认代码生成；
-* 添加 `Sudoku.XmlDocs` 和 `Sudoku.XmlDocs.Console` 项目，用来生成整个解决方案所有项目的文档注释。
+* 增加 `Sudoku.CodeGen.Formattable` 项目用来生成 `ToString` 相关方法。
 
 ### 删除
 
@@ -42,4 +42,5 @@
 * 将注入式语义分析器修改为 VSIX 插件式语义分析器；
 * 把原始 `BitOperations` 的相关代码生成改成用源代码生成器 `Sudoku.CodeGen.BitOperations` 项目自动生成；
 * 将 `Sudoku.CodeGen` 项目里的内容移动到 `Sudoku.CodeGen.KeyedTuple` 项目里；
-* 对所有引用了 `Sudoku.DocComments` 文档注释的成员全部更改了文档注释内容（要么删掉要么重新更新内容）。
+* 对所有引用了 `Sudoku.DocComments` 文档注释的成员全部更改了文档注释内容（要么删掉要么重新更新内容）；
+* 合并 `Sudoku.Solving` 和 `Sudoku.Generating` 项目。
