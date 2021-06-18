@@ -96,4 +96,4 @@
 | [SS9004](Rule-SS9004) | ❌                  | Design                    | ❌              |        |
 | [SS9005](Rule-SS9005) | ⚠                  | Design                    | ✔              |        |
 | [SS9006](Rule-SS9006) | ⚠                  | Design                    | ✔              |        |
-| [SS9006](Rule-SS9007) | ℹ                  | Design                    | ✔              |        |
+| [SS9007](Rule-SS9007) | ℹ                  | Usage                    | ✔              |        |
