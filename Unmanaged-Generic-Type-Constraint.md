@@ -48,7 +48,7 @@ public static unsafe void Swap<T>(T* left, T* right) where T : unmanaged
 考虑计算更快的 `Enum.HasFlag` 方法的 API。我们如果要自己写一个计算更快的、不需要反射处理的机制完成的方法的话，就需要指针来完成。恰好，`Enum` 是基于整数类型的；而 `Enum` 刚好也确实都是 `unmanaged` 类型的对象，因此可以直接对枚举类型的对象使用这种约束。
 
 ```csharp
-public static unsafe bool HasFlag<T>(this T @this, T another) where T : Enum, unmanaged
+public static unsafe bool HasFlag<T>(this T @this, T another) where T : unmanaged, Enum
 {
     switch (sizeof(T))
     {
@@ -72,7 +72,7 @@ public static unsafe bool HasFlag<T>(this T @this, T another) where T : Enum, un
 甚至你可以使用 `switch` 语句来完成：
 
 ```csharp
-public static unsafe bool HasFlag<T>(this T @this, T another) where T : Enum, unmanaged =>
+public static unsafe bool HasFlag<T>(this T @this, T another) where T : unmanaged, Enum =>
     sizeof(T) switch
     {
         1 or 2 or 4 when Unsafe.As<T, int>(ref other) is var i => (Unsafe.As<T, int>(ref @this) & i) == i,
