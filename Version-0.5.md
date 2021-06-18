@@ -20,7 +20,6 @@
 
 * 为 `SudokuGrid` 结构添加 `IsEmpty`、`IsUndefined` 和 `IsDebuggerUndefined` 属性，可用于模式匹配；
 * 添加 `Sudoku.CodeGen.PrimaryConstructor` 项目，用来给一些类自动生成主构造器；
-* 添加 `Sudoku.CodeGen.StructParameterlessConstructor` 项目，用来给结构自动生成一个无参构造器，并禁止任何对象引用此构造器；
 * 添加 `Sudoku.CodeGen.Deconstruction` 项目，用来给非递归嵌套的类型自动生成解构函数；
 * 添加 `Sudoku.CodeGen.Equality` 项目，用来自动生成相等性比较函数 `Equals`；
 * 添加 `Sudoku.CodeGen.HashCode` 项目，用来自动生成哈希码计算函数 `GetHashCode`；
